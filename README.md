@@ -34,6 +34,7 @@ interview-feedback
 interview-transcript-review
 role-job-description
 role-requirements
+work-sample-design
 ```
 
 - **Core skills** (`role-*`, `candidate-*`) are `<subject>-<task>` and role-neutral.
@@ -52,6 +53,7 @@ role-requirements
 - [`interview-transcript-review`](skills/interview-transcript-review/SKILL.md): Extract the evidence from one screen or interview transcript against a role-requirements profile: what was shown, claimed or never asked, and how the interview was run. No verdict.
 - [`role-job-description`](skills/role-job-description/SKILL.md): Write a public job description from a role-requirements profile: the work and outcomes first, a short required list that traces to the profile, and only the sections the inputs support.
 - [`role-requirements`](skills/role-requirements/SKILL.md): Break a role into mission, outcomes and a tiered requirements profile, with knockouts and open questions, before reading candidates; update it as confirmed feedback arrives.
+- [`work-sample-design`](skills/work-sample-design/SKILL.md): Design one role's work sample (take-home, live exercise or past-work walkthrough) for 1 to 3 must-haves: a task on invented or public data, a tested time limit, written instructions and weak, adequate and strong review criteria, fixed before any candidate sees it.
 
 ## Hard rules
 
