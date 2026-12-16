@@ -1,5 +1,5 @@
 ---
-name: work-sample-design
+name: interview-work-sample-design
 description: >-
   Design one work sample for one role (a take-home, a live exercise or a
   past-work walkthrough) that shows 1 to 3 named must-haves: the task on
@@ -8,7 +8,7 @@ description: >-
   sees it. Use when a hiring team wants a work sample or a loop plan has one.
 ---
 
-# work-sample-design
+# interview-work-sample-design
 
 **When to use:** A hiring team wants a take-home, live exercise or past-work walkthrough for a role, or the loop plan includes one, and someone must decide whether it is worth it and design the task and its review before any candidate sees it.
 
