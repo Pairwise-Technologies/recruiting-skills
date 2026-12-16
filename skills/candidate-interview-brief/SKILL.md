@@ -15,7 +15,7 @@ description: >-
 
 **When to use:** A candidate is about to meet the hiring team or a client, and the interviewer needs a short, shareable brief so the interview builds on the screen instead of repeating it.
 
-**When not to use:** Deciding whether the candidate should move forward (candidate-assessment); ordering several candidates (candidate-ranking); a debrief of one transcript (interview-transcript-review); feedback on an interview (interview-feedback); status updates on a slate already presented (candidate-slate-review); outreach (candidate-outreach); an interview script (for a recruiter screen, use interview-screen-guide).
+**When not to use:** Deciding whether the candidate should move forward (candidate-assessment); ordering several candidates (candidate-ranking); a debrief of one transcript (interview-transcript-review); feedback on an interview (interview-feedback); status updates on a slate already presented (candidate-slate-review); outreach (candidate-outreach); an interview script (for a recruiter screen, use interview-screen-guide; for the interviews after the screen, use interview-loop-design).
 
 ## Purpose
 
