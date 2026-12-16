@@ -1,120 +1,125 @@
 ---
 name: interview-screen-guide
 description: >-
-  Turn a role's must-haves into a recruiter-screen guide: logistics first (start, location,
-  schedule, engagement, pay expectations against the confirmed band, neutral work
-  authorization), then topics with open probes, what good evidence sounds like, motivation
-  checks, terms to confirm and a never-ask list. Use before a screen. Topics, not a script.
+  Turn a role's must-haves into a recruiter-screen guide: logistics first (start,
+  location, schedule, engagement, pay expectations against the band, work
+  authorization), then one topic per screen-tagged must-have with an open probe,
+  planned follow-ups and what good and thin evidence sound like, motivation and a
+  close. Use before screening candidates for a role. Topics, not a script.
 ---
 
 # interview-screen-guide
 
-**When to use:** A recruiter is about to screen candidates for a role and wants a guide built from the role's must-haves, so every screen covers the same ground and ends with evidence, not an impression.
+**When to use:** A recruiter is about to screen candidates for a role and wants every screen to cover the same ground and end with evidence, not an impression.
 
-**When not to use:** Deciding whether a candidate moves forward (candidate-assessment); a brief for the next interviewer after the screen (candidate-interview-brief); reading a screen transcript (interview-transcript-review); writing feedback on a screen (interview-feedback); building or changing the bar (role-requirements); a question bank for later interview rounds.
+**When not to use:** Interviews after the screen (interview-loop-design); a brief on one candidate for the next interviewer (candidate-interview-brief); reading a screen afterward (interview-transcript-review, interview-feedback); the verdict on a candidate (candidate-assessment); setting the bar (role-requirements).
 
 ## Purpose
 
-Screens drift: the recruiter reads the resume back, asks whatever comes to mind, learns about a dealbreaker in minute 25, and leaves with "seemed strong". This skill puts the terms that can end a process first, then gives each screen-tagged must-have an open probe, planned follow-ups and a picture of good evidence. It fills the gap candidate-interview-brief leaves (that skill writes no interview script); interview-transcript-review then maps coverage against the same screen-tagged must-haves. Assistive only: the recruiter runs the screen, may change any part of the guide, and decides what happens next. The guide gives no verdict and contacts no one.
+Screens drift: the recruiter reads the resume back, asks what comes to mind, finds a dealbreaker in minute 25 and leaves with "seemed strong". This skill puts the terms that can end a process first, then gives each screen-tagged must-have an open probe, planned follow-ups and a picture of good evidence. Assistive only: the recruiter runs the screen, changes the guide as they see fit, and decides what happens next.
 
 ## Inputs
 
-- **The role-requirements profile,** with its version: must-haves with tiers and signal tags (resume or screen), knockouts and draft items. With no profile, build a quick one with role-requirements and mark it draft.
-- **Confirmed role terms:** start window, location and on-site days, schedule (hours, shifts, travel, on-call), engagement type (employee, contract, contract-to-hire, and through whom), the confirmed pay band or rate, its basis (salary or rate) and whether it may be shared, the sponsorship stance, and the next steps after the screen.
-- **Screen length** (default 30 minutes) and format. A 30-minute screen splits roughly: open 1, logistics 5-6, topics 15-16, motivation 3-4, close 4. A topic takes 3-4 minutes, so 30 minutes holds about 4 topics.
-- Optional: one candidate's resume or candidate-assessment read, for at most 3 candidate-specific checks; a matching `domain-<field>-*` skill for what good evidence sounds like in that field; an earlier guide for this role, so screens stay the same.
+Use whatever exists. Mark anything missing "to confirm" rather than guessing.
+
+- **The role-requirements profile,** with its version: must-haves with tiers and signal tags (resume or screen), strong-plus items, knockouts. With no profile, build a quick one with role-requirements and mark the guide draft.
+- **Role terms:** start window, location and on-site days, schedule (hours, on-call, travel), engagement type and who employs the hire, the pay band and its basis (salary, OTE or rate) and whether it may be shared, sponsorship, next steps after the screen.
+- **Screen length** (default 30 minutes) and format.
+- Optional: one candidate's resume or candidate-assessment read, for up to 3 candidate-specific checks; a matching `domain-<field>-*` skill for what good evidence sounds like.
 
 ## Outputs
 
 - **One screen guide** in the format below, marked draft until the recruiter accepts it.
-- **Recruiter notes,** given separately and never inside the guide: terms still to confirm with the hiring team, items left out and why, topics that did not fit the time.
+- **Recruiter notes,** kept out of the guide: terms to confirm with the hiring team, items left out and why, resume checks to do before each screen.
 
 ## Procedure
 
-1. **Check the inputs.** Use whatever exists; mark anything missing "to confirm" rather than guessing. Note the profile version and which terms are confirmed. An unconfirmed term is never stated to the candidate; it goes in the notes as "to confirm with the hiring team".
-2. **Logistics first, before any topic.** One line per item, with a neutral question and the confirmed term beside it:
-   - **Start and notice:** when they could start; any notice period.
-   - **Location and on-site:** the on-site days, region or remote rule as confirmed; for on-site work, commute or relocation stance.
-   - **Schedule:** hours, shifts, travel or on-call as confirmed.
-   - **Engagement type:** state it plainly (employee or contract, through whom, and the pay basis, salary or hourly; give a figure only if the band may be shared); ask whether it works for them.
-   - **Pay or rate expectations:** ask what they are looking for in this move, on the same basis as the band, and check it against the confirmed band. If the band is approved to share, share it and ask whether it works. If it is confirmed but not approved to share, check privately; if asked, say you will come back once it can be shared. With no confirmed band, ask the expectation and flag the band to confirm; never invent one. Never ask what they earn now or earned before (banned in many places, and the answer anchors pay); if they volunteer it, do not record it, and return to expectations.
-   - **Work authorization:** only this, in the same words for every candidate: "Are you legally authorized to work in <country>? Will you now or in the future need sponsorship for employment visa status?" Record yes or no. Never ask about citizenship, nationality, origin or visa details. If the role carries an export-control or clearance rule, write no question for it here: flag it so the hiring company supplies approved wording.
-   If an item does not fit, the recruiter says so plainly and asks whether it rules the role out for them, then decides whether to continue.
-3. **Pick the topics.** Every screen-tagged must-have, Critical and High first, plus any knockout the logistics did not cover. Skip resume-tagged items unless the resume is silent or contradicts itself; in a guide for all candidates, list them in the notes as a resume check before each screen. Strong-plus items go under "if time" and never act as gates; draft items stay out and go in the notes. To fit the time, first merge items one answer would cover, then drop the lowest tier; what does not fit goes in the notes as a topic for a later round.
-4. **Write each topic** as one line of why (the must-have and the outcome it serves), then:
-   - **Probe:** one open, past-behavior prompt ("Walk me through the last time you..."). It never names the bar or hints at the wanted answer: "We need someone who has owned X; have you?" is leading.
-   - **Follow-ups,** 2-3, planned and neutral, used only when an answer is thin or off track: what they did themselves, what went wrong and what they changed, how they knew it worked. Probe every candidate the same way.
-   - **Good / thin:** good evidence names the specific work, their own part in the first person, a problem, and a result with a baseline; thin evidence is "we" with no own part, vocabulary with no steps, or a number with no baseline. Use a domain skill's ownership cues here when one matches. Use a hypothetical ("What would you do if...") only where the profile does not need direct experience, and note that its answer is inferred, not shown.
-5. **Motivation checks,** 2-3 open probes: what draws them to this role, what they want the next move to give them (toward, not only away from), why now, and any timing that would affect a decision. Ask about the timing of other processes, never which companies or what they offer. Do not probe personal reasons for a move.
-6. **Candidate-specific checks** (optional, at most 3): open items from a candidate-assessment read, or a resume contradiction, asked after the core topics. The core topics stay the same for every candidate in the round.
-7. **Close:** confirm back what was heard (start, location, engagement type, their pay expectation, and the band only if it may be shared), give next steps as confirmed, then take the candidate's questions. Never promise a term the role has not confirmed.
-8. **Add the never-ask list and the local-law line** to every guide, in full. Never ask: age or birth year; marital or family status, children, pregnancy or childcare; religion; health, medical history, disability or genetic information; national origin, citizenship, nationality, ancestry or native language; race, color or ethnicity; sex, gender identity or sexual orientation; arrest or criminal record; military or veteran status; salary history or current pay. If the candidate volunteers any of these, do not follow up and do not record it. Rules on what may be asked in a screen vary by location; the reader should check local law. This skill gives no legal advice beyond that line.
-9. **Self-check, hand it to the recruiter and stop.** Every topic traces to a must-have; no probe leads; no salary-history, current-pay or protected-characteristic question anywhere; no unconfirmed term stated as fact; the minutes add up. After the screen, interview-transcript-review maps coverage against the same screen-tagged must-haves, and interview-feedback drafts the feedback.
+1. **Check the inputs.** Note the profile version and which terms are confirmed. A term that is not confirmed is never stated to the candidate; it goes in the notes.
+2. **Logistics first.** One line each: a neutral question and the role's term beside it.
+   - **Start:** when they could start; any notice period.
+   - **Location and schedule:** on-site days, hours, on-call or travel, as confirmed.
+   - **Engagement:** say it plainly (employee or contract, and of whom) and ask whether it works for them.
+   - **Pay:** ask what they are looking for in this move, on the band's basis. If the band may be shared, share it. If not, check privately and say you will come back on it. With no band, ask and flag the band to confirm. Never ask what they earn now or earned before: it anchors pay, and many places ban the question. If they volunteer it, do not record it.
+   - **Work authorization:** the same two questions for everyone: "Are you authorized to work in <country>? Will you now or in the future need sponsorship?" Nothing about citizenship, nationality or visa details.
+   If a term does not work for them, ask whether it rules the role out, then decide whether to go on.
+3. **Pick the topics.** Every screen-tagged must-have, Critical and High first, plus any knockout the logistics did not cover. Resume-tagged items go in the notes as a resume check before each screen, unless the resume is silent. A 30-minute screen holds about 4 topics of 3 to 4 minutes. To fit, merge items one answer would cover, then drop the lowest tier into the notes for a later round. Strong-plus items go under "If time" and never act as gates.
+4. **Write each topic:** the must-have, its tier and one line on why it matters, then:
+   - **Probe:** one open, past-behavior prompt ("Walk me through the last time you..."). Never name the bar: "We need someone who has owned X; have you?" hands over the answer.
+   - **Follow-ups,** 2 or 3, planned and neutral, used when an answer is thin: what they did themselves, what went wrong and what they changed, how they knew it worked. Use them the same way with every candidate.
+   - **Good / thin:** good evidence names the specific work, their own part, a problem and a result with a baseline. Thin evidence is "we" with no own part, vocabulary with no steps, or a number with no baseline.
+5. **Motivation,** 2 or 3 open probes: what draws them to this role, what they want the next role to give them, any timing that affects a decision. Ask about the timing of other processes, not which companies or what they offer.
+6. **Candidate-specific checks** (optional, at most 3), after the core topics: open items from a candidate-assessment read or a resume contradiction. The core topics stay the same for every candidate.
+7. **Close:** confirm back start, location, engagement and their pay expectation; give next steps as confirmed; take their questions. Never promise a term that is not confirmed.
+8. **Off-limits line,** in every guide: ask only about the job; never ask about protected characteristics (age, family, health, religion, origin and similar) or about pay history, and do not follow up or record them if volunteered. Rules on what may be asked vary by location; check local law.
+9. **Self-check and hand off.** Every topic traces to a must-have; no probe leads; nothing unconfirmed is stated as fact; the minutes add up. After the screen, interview-transcript-review reads it against the same must-haves.
 
 ## Output format
 
 ```
-DRAFT · Screen guide: <role> · profile <version> · <length>, <format> · <candidate label or all candidates>
-Open (1 min): who you are, the plan for the call, how long.
-Logistics (first, <n> min): one line per step 2 item: <question> | role: <confirmed term or to confirm>
+DRAFT · Screen guide: <role> · profile <version> · <length>, <format> · <all candidates or candidate label>
+Open (1 min): who you are, the plan for the call.
+Logistics (<n> min): <question> | role: <term or to confirm>
 Topics (<n> min):
   <n>. <must-have> (<tier>): <why>
-     Probe: ...  Follow-ups: ...  Good: ... | Thin: ...
+     Probe: ...  Follow-ups: ...
+     Good: ... | Thin: ...
   If time: <strong-plus items, not gates>
-Motivation (<n> min): <2-3 probes>
-Candidate-specific (optional): <up to 3>
-Close (<n> min): confirm back <terms>; next steps; their questions.
-Never ask: <the full list from step 8, including salary history or current pay>
-Rules on what may be asked in a screen vary by location; check local law.
+Motivation (<n> min): ...
+Candidate-specific (optional): ...
+Close (<n> min): confirm back ...; next steps; their questions.
+Off-limits: <step 8 line>
 ```
 
 ## Worked synthetic example
 
-**Role (synthetic):** Senior Backend Engineer at Example Software Co. (fictional), owning services that other product teams call. Profile v1, confirmed. Screen-tagged must-haves: led the design of a production service other teams depend on (Critical); designed APIs used by other teams (High); schema changes on a live relational database (High); mentored engineers through technical decisions (Medium). Resume-tagged: a typed backend language (High). Coding is assessed by a take-home exercise later in the loop. Strong-plus: incident response and on-call. Terms: employee, hybrid 2 days a week at the main office, standard day hours, start within 6 weeks, confirmed salary band approved to share, no sponsorship, next steps the take-home and a hiring-manager interview. 20-minute video screen. A candidate-assessment read on Jordan Example (synthetic) left one open item: the latest title is Tech Lead, but every resume line describes solo work.
+**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional), profile v2 from role-requirements, search run by Ridgeway Talent (fictional). Screen-tagged: closed full-cycle deals as the named seller (Critical); runs own discovery and forecast (Medium); works well in a 6-person team with a hands-on manager (Medium). Resume-tagged: sold to finance or HR buyers, 2+ years carrying quota, B2B SaaS. Terms: on Fernvale's payroll, hybrid 2 days in Denver, start within about 6 weeks, OTE band approved to share (50/50 base and commission), no sponsorship. Next: hiring-manager interview, then a panel.
 
 ```
-DRAFT · Screen guide: Senior Backend Engineer · profile v1 · 20 min, video · Jordan Example
-Open (1 min): name, role, plan: terms first, then your work, then your questions.
-Logistics (first, 5 min):
-  Start and notice: When could you start? Any notice period? | role: within 6 weeks
-  Location: Hybrid, 2 days a week at the main office. How does that work for you? | role: confirmed
-  Schedule: Standard day hours. Any issue? | role: confirmed
-  Engagement: Full-time, salaried employee of Example Software Co. Does that suit you? | role: confirmed
-  Pay: What are you looking for in this move? Then share the band. | role: band on file, shareable
-  Work authorization: the two-part question, <country> = the US | role: no sponsorship
-Topics (8 min):
-  1. Led design of a service other teams depend on (Critical), merged with APIs for other teams (High): year-one outcome is a new shared service.
-     Probe: Walk me through the last service you designed that other teams called. Follow-ups: Which design calls were yours? What did you change after teams started using it? How did you know it held up?
-     Good: names the service and its callers, a trade-off they chose, a change after launch, a result with a baseline. | Thin: "we built it", design vocabulary, no change after launch.
-  2. Schema changes on a live relational database (High): the new service must change data without downtime.
-     Probe: Tell me about the last schema change you made to a table in live use. Follow-ups: What could have gone wrong, and what did you do about it? How did you check it worked?
-     Good: the table, the steps (backfill, staged rollout), a rollback plan, how they checked. | Thin: "the ORM ran it", test data only.
-  If time: incident response and on-call (strong-plus, not a gate).
-Motivation (2 min): What draws you to this role? What should your next role give you that this one doesn't? Any timing we should know about?
-Candidate-specific (1 min): Your latest title is Tech Lead, and your resume lines describe your own work. How did the lead part of the role work?
-Close (3 min): confirm start, office days, employee role, pay against band; next are the take-home and a hiring-manager interview; your questions.
-Never ask: (the full list from step 8)
-Rules on what may be asked in a screen vary by location; check local law.
+DRAFT · Screen guide: Mid-market AE, Fernvale · profile v2 · 30 min, phone · all candidates
+Open (1 min): name, Ridgeway is running Fernvale's search, plan: terms, then your work, then your questions.
+Logistics (6 min):
+  Start: When could you start? Any notice period? | role: within about 6 weeks
+  Location: Hybrid, 2 days a week in Denver. How does that work for you? | role: confirmed
+  Engagement: Full-time on Fernvale's own payroll. Does that suit you? | role: confirmed
+  Pay: What on-target earnings are you looking for? Then share the band and the 50/50 split. | role: shareable
+  Work authorization: the two questions, <country> = the US | role: no sponsorship
+Topics (16 min):
+  1. Closed full-cycle deals as the named seller (Critical): the first 4 deals by month 6 are theirs alone.
+     Probe: Walk me through the last deal you closed, from first contact to signature.
+     Follow-ups: Which steps were yours, and who else was involved? Where did it nearly stall? How large was it, and how long did it take?
+     Good: the buyer, deal size, cycle length, own steps, a stall and how they moved it. | Thin: "we closed it", attainment with no quota size.
+  2. Runs own discovery and forecast (Medium): their forecast feeds regional planning.
+     Probe: Tell me about a first call with a finance or HR buyer that changed how you ran the deal.
+     Follow-ups: What did you learn on that call? How did the deal go into your forecast, and did it land there?
+     Good: the questions they asked, the problem they found, a forecast call and how it held. | Thin: a demo walkthrough, "my manager forecasts".
+  3. Works well in a 6-person team with a hands-on manager (Medium): the manager joins many calls.
+     Probe: Tell me about a deal where your manager got closely involved.
+     Follow-ups: What did they do? What did you change afterward?
+     Good: a specific deal, the manager's part, what they took from it. | Thin: general statements about teamwork.
+  If time: sourced own pipeline (strong-plus, not a gate).
+Motivation (3 min): What draws you to this role? What should your next role give you? Any timing we should know about?
+Close (4 min): confirm start, Denver days, Fernvale payroll, their OTE expectation; next is the hiring-manager interview; their questions.
+Off-limits: ask only about the job; nothing on age, family, health, religion, origin and similar, or pay history. Rules vary by location; check local law.
 ```
 
-**Recruiter notes:** the typed-language must-have skipped: resume-tagged and shown on the resume. API design merged into topic 1, because one answer covers both. Mentoring (Medium) dropped to fit 20 minutes; carry it to the hiring-manager interview. Coding is left to the take-home; do not test it in the screen.
+**Recruiter notes:** before each screen, check the resume for finance or HR buyers, 2+ years carrying quota and B2B SaaS. Deal ownership is topic 1 because it is the Critical item and the one a short screen most often never reaches. Relocation support is still open: if asked, say you will confirm.
 
 ## Failure modes / edge cases
 
 - Logistics left to the end, so a dealbreaker surfaces after 25 minutes of topics.
-- Probes that name the bar, so the candidate hears the wanted answer and gives it; or probing one candidate harder than another, so screens stop being comparable.
-- Treating the guide as a rigid script: probes keep screens comparable, but the recruiter still listens and follows the thread.
+- A probe that names the bar, so the candidate gives the wanted answer.
+- Probing one candidate harder than another, so screens stop being comparable.
+- Reading the guide as a script instead of listening and following the thread.
 - Treating a strong-plus item as a gate, or a hypothetical answer as shown experience.
 
 ## Forever don'ts
 
-- Never contact, schedule, advance or reject a candidate from this skill; the recruiter runs the screen and decides.
-- Never include salary-history or current-compensation questions (banned in many jurisdictions).
-- Never ask about protected characteristics, or about citizenship, nationality or origin; work authorization uses only the neutral two-part question.
-- Never invent role terms, a pay band or must-haves; write "to confirm".
+- Never contact, schedule, advance or reject a candidate from this skill.
+- Never ask about pay history or protected characteristics.
+- Never invent role terms, a band or must-haves; write "to confirm".
 - No numeric scores; no production scoring internals.
 - Synthetic examples only; no real candidate or client names.
 
 ## Provenance
 
-Adapted from the structured-interview research in `docs/SOURCES.md` (Levashina et al. 2014; Schmidt and Hunter 1998 with Sackett et al. 2022; Google re:Work structured interviewing guide) and the role-requirements profile format, turned into a pre-screen guide; written for issue 6; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
+Built on the structured-interview research in `docs/SOURCES.md` (planned neutral follow-ups, past-behavior questions, evidence judged per must-have) and the role-requirements profile format; dry-run by fresh agents on synthetic cases; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
