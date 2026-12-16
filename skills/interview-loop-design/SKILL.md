@@ -22,50 +22,50 @@ Ad hoc loops drift: each interviewer asks their favorite questions, three people
 
 Use whatever exists. Mark anything missing as "to confirm" rather than guessing.
 
-- **The role-requirements profile,** with its version: confirmed must-haves with tiers and signal tags, strong-plus items, knockouts and draft items. With no profile, build a quick one with role-requirements and mark the loop draft.
-- **What the screen covers:** an interview-screen-guide output if one exists; otherwise the screen-tagged must-haves and knockouts.
-- **The panel:** who can interview, their role and what they can judge; how many rounds and how much candidate time the team will support.
-- **Whether a work sample is used,** and which must-haves it is meant to show.
+- **The role-requirements profile,** with its version: confirmed must-haves with tiers and signal tags (resume or screen), strong-plus items, knockouts and draft items. With no profile, build a quick one with role-requirements and mark the loop draft.
+- **What the screen covers:** an interview-screen-guide output if one exists; otherwise assume it settles logistics and knockouts and only touches must-haves briefly.
+- **The panel:** who can interview, their role and what they can judge; how many rounds and how much candidate time the team will support; the process's scoring scale, if any.
+- **Whether a work sample is used,** which must-haves it is meant to show, and its time for the candidate.
 - Optional: a matching `domain-<field>-*` skill for what strong evidence sounds like; an earlier loop for this role.
 
 ## Outputs
 
 - **One loop plan,** marked draft until the hiring team accepts it: rounds, a coverage map (each must-have and who assesses it) and one kit per interviewer.
-- **Recruiter notes,** given separately: items that did not fit, draft items left out, panel gaps (a must-have no one on the panel can judge), anything to confirm.
+- **Recruiter notes,** given separately: items that did not fit, draft items left out (and where each would go if confirmed), panel gaps (an item no one on the panel can judge), anything to confirm.
 
 ## Procedure
 
-1. **Check the inputs.** Plan only confirmed must-haves; draft items go in the notes. Logistics, pay, work authorization and knockouts stay with the screen; the loop never asks them. A resume-tagged item comes into the loop only if it needs depth the resume cannot show.
-2. **Size the loop.** Usually 3 to 4 interviews after the screen, plus a work sample if used; past about four, each extra interview adds little and costs the candidate time. Each interview runs 45 to 60 minutes; past an hour, both sides tire. Plan 12 to 15 minutes per must-have plus about 10 for the open and the candidate's questions, so an interview holds 2 or 3 must-haves.
-3. **Map coverage.** Give each must-have one interviewer, the person best placed to judge it (the hiring manager for owning outcomes, a peer for technical depth, a partner team for working across teams). A Critical item may get a second interviewer asking a different question; no item gets more than two. If it does not fit, first merge items one answer covers, then move the lowest tier to the notes; never drop a Critical item silently. Strong-plus items go under "if time" and never act as gates.
-4. **Fit in a work sample, if used,** without designing it: name the must-haves it shows, count it as one of their assessors, and place it and its review in the round order. Interviewers may discuss the sample, but do not re-test what it covers. Its task, time limit and review are the same for every candidate.
+1. **Check the inputs.** Plan only confirmed must-haves. Logistics, pay, work authorization and knockouts stay with the screen; the loop never asks them. Where a must-have sits next to a knockout (incident work beside an on-call rule), tell the interviewer to ask about past work, not availability. A screen's brief probe does not count as a loop assessor. A resume-tagged item the resume shows counts "resume" as its assessor; if it needs depth, merge it into a related item.
+2. **Size the loop.** Usually 3 to 4 interviews after the screen, plus a work sample if used; past about four, each extra interview adds little and costs the candidate time. Each interview runs 45 to 60 minutes; past an hour, both sides tire. Plan 10 to 15 minutes per must-have (one main question and its follow-ups), about 10 for the open and the candidate's questions, and about 5 per candidate-specific check, so an interview holds 2 or 3 must-haves. Rounds may differ in length, but each round is the same length for every candidate.
+3. **Map coverage.** Give each must-have one interviewer, the person best placed to judge it (the hiring manager for owning outcomes, a senior engineer or peer for technical depth, a partner team for working across teams). A Critical item may get a second interviewer asking a different question; more than two only if the hiring team asks, with the reason in the notes. If it does not fit, merge items one answer covers, then move the lowest tier to the notes; never drop a Critical item silently. If an interviewer owns only one item, give it two questions or shorten the round; never add filler. Strong-plus items go under "if time" with an owner and never act as gates.
+4. **Fit in a work sample, if used,** without designing it: name the must-haves it shows, count it as one of their assessors, add its time to the candidate's total, and schedule its review before the interviewer who discusses it. Discussing the sample is part of the sample, not a second assessor; interviewers may see the submission but not its review, and do not re-test what it covers. Its task, time limit and review are the same for every candidate.
 5. **Write each interviewer's kit** before any interview:
    - **Focus:** the must-haves this interviewer owns, and what to leave to whom.
-   - **Questions,** 1 or 2 per must-have: open and about past behavior ("Walk me through the last time you..."), never naming the bar or the wanted answer. Use a hypothetical only where the profile does not require direct experience, and mark its answer inferred, not shown.
+   - **Questions,** 1 or 2 per must-have: open and about past behavior ("Walk me through the last time you..."). Naming the topic is fine ("a failure in a system you ran"); naming the bar or the technique you hope to hear ("did you use retries?") is leading. Use a hypothetical only where the profile does not require direct experience, and mark its answer inferred, not shown.
    - **Follow-ups,** 2 or 3, planned and neutral, used only when an answer is thin or off track, the same way for every candidate: what they did themselves, what went wrong and what they changed, how they knew it worked.
    - **Anchors:** weak, adequate and strong, each describing what the answer contains (the specific work, their own part, a problem, a result with a baseline), never the person's manner, accent, confidence or background.
-6. **Keep the loop the same for every candidate:** the same interviewers where feasible, questions in the same order, follow-up rules, time and work sample. Every interviewer gets the same packet (resume, profile, and a candidate-interview-brief if used), never another interviewer's notes. At most 2 candidate-specific checks from the screen's open items, asked after the core questions by the interviewer whose area they fall in. A mid-search change gets a new loop version and applies to everyone still in process.
+6. **Keep the loop the same for every candidate:** the same interviewers where feasible, questions in the same order, follow-up rules, time and work sample. Every interviewer gets the same packet (resume, profile, and a candidate-interview-brief if used), never another interviewer's notes. Each kit keeps an empty slot for at most 2 candidate-specific checks; the recruiter fills it per candidate from the screen's open items, asked after the core questions. A mid-search change gets a new loop version and applies to everyone still in process.
 7. **Keep authenticity and identity checks separate** from must-have evidence. Interviewers tag each answer's basis (verified: walked through in specific detail; or claimed) and note contradictions with the resume or screen on their own line, never inside a must-have score; candidate-assessment makes the authenticity call. Checking that the interviewee is the applicant is a process step the hiring company owns, run the same way for everyone, never guessed from appearance, voice, accent or name, and never part of a score.
-8. **Prep the interviewers.** Send each the kit and the profile ahead of time. Before the first candidate, a short session: read one sample answer against each kit's anchors so everyone reads them the same way; the never-ask list; take notes of what the candidate said and did, with short quotes.
-9. **Scores are written independently before discussion.** Each interviewer writes notes and their own score on the process's scale, against their anchors, before any discussion and before reading anyone else's feedback. Discussion and the decision belong to the hiring team.
+8. **Prep the interviewers.** Send each the kit and the profile ahead of time. Before the first candidate, a short session: the recruiter or hiring manager writes one short sample answer per kit and everyone reads it against the anchors, so they read them the same way; the never-ask list; take notes of what the candidate said and did, with short quotes.
+9. **Scores are written independently before discussion.** Each interviewer writes notes and their own score on the process's scale (with none, weak, adequate or strong per must-have), against their anchors, before any discussion and before reading anyone else's feedback. Discussion and the decision belong to the hiring team.
 10. **Add the never-ask list and the local-law line** to every kit, in full. Never ask: age or birth year; marital or family status, children, pregnancy or childcare; religion; health, medical history or disability; national origin, citizenship, nationality, ancestry or native language; race or ethnicity; sex, gender identity or sexual orientation; arrest or criminal record; military or veteran status; salary history or current pay. If a candidate volunteers any of these, do not follow up and do not record it. Rules on what may be asked in an interview vary by location; check local law. This skill gives no legal advice beyond that line.
-11. **Self-check and stop.** Every confirmed must-have has 1 or 2 assessors; every question is open and traces to a must-have; every must-have has anchors; the minutes add up; no leading question, never-ask item or pay figure anywhere. Hand the plan to the recruiter. Later, interview-transcript-review can take a kit's focus as what the interview was meant to cover, and candidate-interview-brief can take the rounds as its stage plan.
+11. **Self-check and stop.** Every confirmed must-have has 1 or 2 assessors; every core question is open and traces to a must-have; every must-have has anchors; the minutes add up in every round; no question is leading or asks a never-ask item; no pay figure anywhere. Hand the plan to the recruiter. Later, interview-transcript-review can take a kit's focus as what the interview was meant to cover, and candidate-interview-brief can take the rounds as its stage plan.
 
 ## Output format
 
 ```
-DRAFT · Interview loop: <role> · profile <version> · loop v<n> · <n> interviews, <length each>
-Rounds: <n>. <interviewer>, <min>: <must-haves>   Work sample, if used: <must-haves>, <slot>
-Coverage: <must-have> (<tier>): <1-2 assessors>, one line each
-If time: <strong-plus items, not gates>
-Kit: <interviewer> · <min>
+DRAFT · Interview loop: <role> · profile <version> · loop v<n> · <n> interviews, <minutes per round>
+Rounds: <n>. <interviewer>, <min>: <must-haves>   Work sample, if used: <must-haves>, <slot>, <candidate time>
+Coverage: <must-have> (<tier>): <1-2 assessors> · <next must-have> ...
+Kit: <interviewer> · <min>: <minutes per segment>
   Focus: <must-haves owned>; leave <items> to <whom>
   <must-have>: Q: ...  Follow-ups: ...
     Weak: ... | Adequate: ... | Strong: ...
-  Candidate-specific: up to 2, after the core questions
+  If time: <strong-plus item owned here, not a gate>   Candidate-specific: <empty slot, up to 2>
+  Tag each answer verified or claimed; contradictions on their own line.
   Write notes and your own score before any discussion.
-Never ask: <the full list from step 10>
-Rules on what may be asked in an interview vary by location; check local law.
+  Never ask: <the full list from step 10>
+  Rules on what may be asked in an interview vary by location; check local law.
 ```
 
 ## Worked synthetic example
@@ -74,14 +74,12 @@ Rules on what may be asked in an interview vary by location; check local law.
 
 ```
 DRAFT · Interview loop: Electrical Engineer II · profile v2 · loop v1 · 3 interviews, 45 min each
-Rounds: 1. Hiring manager: power board ownership; validation test plans
-  2. Senior EE: power board ownership (second view, design choices); schematic capture
-  Work sample, if used: bench debug, after round 2   3. Firmware lead: firmware bring-up; the sample
-Coverage: power board (Critical): hiring manager, senior EE · bench debug (High): work sample, firmware lead
-  schematic capture (High): senior EE · test plans (Medium): hiring manager · firmware bring-up (Medium): firmware lead
-If time: motor-drive safety standards (strong-plus, not a gate)
-Kit: Hiring manager · 45 min
-  Focus: power board ownership; validation test plans. Leave schematics to the senior EE, debug to the sample.
+Rounds: 1. Hiring manager: power board ownership; test plans   2. Senior EE: power board design choices; schematic depth
+  Work sample, if used: bench debug, after round 2, reviewed before round 3   3. Firmware lead: firmware bring-up; discusses the sample
+Coverage: power board (Critical): hiring manager, senior EE · bench debug (High): work sample · schematic capture (High): resume,
+  depth merged into the senior EE's design question · test plans (Medium): hiring manager · firmware bring-up (Medium): firmware lead
+Kit: Hiring manager · 45 min: open 5 · power board 15 · test plans 12 · slot 5 · their questions 8
+  Focus: power board ownership; test plans. Leave design choices and schematics to the senior EE, debug to the sample.
   Power board: Q: Walk me through the last board you took from schematic to working hardware.
     Follow-ups: Which decisions were yours alone? What failed at bring-up, and what did you change? How did you know it met spec?
     Weak: "we designed it", block-diagram terms, no failure | Adequate: own part named, one bring-up problem and its fix
@@ -89,18 +87,17 @@ Kit: Hiring manager · 45 min
   Test plans: Q: Tell me about a test plan you wrote that caught a problem before production.
     Follow-ups: What did you leave out, and why? What did the results change?
     Weak: ran someone else's plan | Adequate: wrote it, says what it covered | Strong: explains coverage choices, names the defect and the change
-  Write notes and your own score before any discussion.
-Never ask: (the full list from step 10)
-Rules on what may be asked in an interview vary by location; check local law.
+  If time: none here (safety standards sit with the senior EE)   Candidate-specific: empty slot, up to 2
+  (basis tag, notes-and-score line, never-ask list in full, local-law line, as in the format)
 ```
 
-**Recruiter notes:** schematic capture is resume-tagged and shown on resumes; the senior EE probes depth, not presence. The senior EE's power-board question asks about design trade-offs, not the same walkthrough. Kits for rounds 2 and 3 follow the same pattern.
+**Recruiter notes:** the senior EE's power-board question asks about design trade-offs, not the same walkthrough. Kits for rounds 2 and 3 follow the same pattern.
 
 ## Failure modes / edge cases
 
 - Several interviewers probing the same strength while a Critical must-have goes unasked.
 - Anchors written after the interviews, so they bend toward the candidate the team liked.
-- Different questions or follow-ups for different candidates, so interviews stop being comparable.
+- Different questions, follow-ups or time for different candidates, so interviews stop being comparable.
 - A doubt about authenticity or identity folded into a must-have score.
 - Discussion before everyone has written a score, so the first voice anchors the rest.
 - Adding a fifth or sixth interview to settle doubt instead of assigning the open must-have.
