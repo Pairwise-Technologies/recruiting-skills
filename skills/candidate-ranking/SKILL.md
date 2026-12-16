@@ -81,23 +81,23 @@ Turn per-candidate reads into an ordered slate the decision maker (hiring manage
 
 ## Worked synthetic example
 
-**Role (synthetic):** the Fernvale mid-market Account Executive profile from role-requirements (fictional). Agency direct-hire through Ridgeway Talent (fictional), hybrid 2 days a week in Denver, OTE about $150K (no hard cap stated). Critical: closed full-cycle deals as the named seller. Requirements v2, Nov 1. Seven candidates.
+**Role (synthetic):** the Fernvale mid-market Account Executive profile from role-requirements (fictional). Agency direct-hire through Ridgeway Talent (fictional), hybrid 2 days a week in San Jose, OTE about $200K (no hard cap stated). Critical: closed full-cycle deals as the named seller. Requirements v2, Nov 1. Seven candidates.
 
 **Gate report:** Marcus Hale works at Fernvale now (current employee, a profile knockout). Jo Brennan was placed by Ridgeway 7 months ago (12-month client-agreement rule). Sam Ortiz has only booked meetings for other sellers and never carried a quota (Critical miss).
 
 **rank 1: Elena Sorensen** (confidence: high)
 - **Why:** 3 years closing mid-market HR software deals as the named seller; grew her territory from 6 to 15 accounts.
 - **Vetted:** yes, screened for this role Nov 3, named three deals she closed alone.
-- **Location:** Denver. **Risk:** asked $160K OTE, just above the band.
+- **Location:** San Jose. **Risk:** asked $210K OTE, just above the band.
 
 **rank 2: Kofi Mensah** (confidence: medium: the region launch is from his public profile, fit is verified)
 - **Why:** closes full-cycle deals selling finance software; owned a region from launch.
 - **Vetted:** partial, screened in June for an enterprise AE role.
-- **Location:** Boulder, commutable. **Risk:** competing offer due next week.
+- **Location:** Santa Clara, commutable. **Risk:** competing offer due next week.
 
 **rank 3: Dana Whitfield** (confidence: low: deal ownership is claimed, not verified)
 - **Why:** sells payroll software to finance and HR leads; "142% of quota" has no baseline.
-- **Vetted:** no. **Location:** Denver. **Risk:** resume and profile titles disagree.
+- **Vetted:** no. **Location:** San Jose. **Risk:** resume and profile titles disagree.
 
 **Not recommended:** Ana Cole, last carried a quota in 2016, now leads sales enablement (stale, drift).
 

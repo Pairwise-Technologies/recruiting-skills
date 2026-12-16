@@ -71,7 +71,7 @@ Off-limits: <step 10 line>
 ```
 DRAFT · Offer plan: Dana Whitfield · Mid-market AE · Fernvale employs and issues · decided 25 Nov by the hiring manager · conditions: met · caller hiring manager
 Pre-close (25 Nov, recruiter): start: 4 weeks' notice, 5 Jan works | approved | match
-  Location: hybrid, 2 days in Denver | approved | match · Travel: monthly Mountain-region client visits | v3 | CHANGED; Dana: "that's fine"
+  Location: hybrid, 2 days in San Jose | approved | match · Travel: monthly West-region client visits | v3 | CHANGED; Dana: "that's fine"
   Pay: heard the OTE band and 50/50 split at the screen; expects an OTE inside it | approved | match
   Other processes: a final round elsewhere, answer due 27 Nov, before our planned 1 Dec offer | SURPRISE, to the hiring manager
   Test: "If the terms are as discussed, anything likely to stop you?" Dana: "The base. Half my pay at risk while a new territory builds."
@@ -79,7 +79,7 @@ Can move: offer call date, to 26 Nov; a ramped first-quarter quota, approved by 
   Cannot: the 50/50 split, because every AE has the same plan · OTE stays inside the band
   Competing offer or counter: no matching; the earlier call meets the timing
 Offer check: title AE, Mid-Market | OK · OTE inside the band, 50/50 | OK · start 5 Jan | OK · travel line | OK
-  Location: draft "on-site, Denver office" (template) | agreed hybrid, 2 days | MISMATCH, fix by the hiring manager
+  Location: draft "on-site, San Jose office" (template) | agreed hybrid, 2 days | MISMATCH, fix by the hiring manager
 Call (hiring manager, 26 Nov): why them: Dana moved a stalled procurement deal with a finance sponsor, the work the first deals need
   · terms as checked, then questions · decide by 30 Nov, Dana's ask, after the other final round; 5 Jan still allows 4 weeks'
   notice · next: recruiter call 28 Nov

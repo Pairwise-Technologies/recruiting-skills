@@ -75,7 +75,7 @@ Off-limits: <step 9 line>
 
 ## Worked synthetic example
 
-**Role (synthetic):** Mid-market AE at Fernvale (fictional), profile v2; search by Ridgeway Talent (fictional). Critical: closed full-cycle deals as the named seller (screen). High: sold software to finance or HR buyers (resume); 2+ years carrying quota (resume). Not required: payroll specifically, enterprise titles, any one CRM. Knockouts: US work authorization; hybrid, 2 days in Denver. Relocation support undecided.
+**Role (synthetic):** Mid-market AE at Fernvale (fictional), profile v2; search by Ridgeway Talent (fictional). Critical: closed full-cycle deals as the named seller (screen). High: sold software to finance or HR buyers (resume); 2+ years carrying quota (resume). Not required: payroll specifically, enterprise titles, any one CRM. Knockouts: US work authorization; hybrid, 2 days in San Jose. Relocation support undecided.
 
 ```
 DRAFT · Sourcing plan (internal): Mid-market AE, Fernvale · profile v2 · first wave 12
@@ -90,13 +90,13 @@ Channels: 1. Rediscovery: past finalists have evidence on file · 2. Referrals: 
 Market map: HR, payroll, benefits and finance software · adjacent: other software sold to finance teams · off-limits removes: Fernvale
 Strings: Broad: ("account executive" OR "senior account executive" OR "commercial account executive" OR "territory manager") AND (payroll OR
     HRIS OR HCM OR "finance software" OR CFO OR controller OR "HR director")
-  Narrow: <broad> AND (quota OR attainment) AND ("new logo" OR "full-cycle") AND (Denver OR Boulder) -"renewals manager" (run first: broad drew renewals-only profiles)
+  Narrow: <broad> AND (quota OR attainment) AND ("new logo" OR "full-cycle") AND ("San Jose" OR "Santa Clara") -"renewals manager" (run first: broad drew renewals-only profiles)
   Widen: add "sales executive", then the commuting area (not past it), then drop "new logo" OR "full-cycle", then quota
 Stop: a pass with no new title, buyer and quota match ends a channel · under 12 after every widen step and channel: hiring manager · hand off at 12
-MARKET READ (for the hiring manager) · after 8: modest supply near Denver · most hold "Account Executive", few "Mid-Market" · hard: deal
+MARKET READ (for the hiring manager) · after 8: modest supply near San Jose · most hold "Account Executive", few "Mid-Market" · hard: deal
   ownership shows only in a screen · rarest: finance or HR buyers nearby · off-limits shrinks the pool: a little
   · proposed (through role-requirements): no must-have change; settle relocation support first
-HAND-OFF · 2 of 12 shown, in the order found, not ranked · off-limits checked for each · knockouts to confirm: US work authorization, Denver 2 days
+HAND-OFF · 2 of 12 shown, in the order found, not ranked · off-limits checked for each · knockouts to confirm: US work authorization, San Jose 2 days
   Kofi Mensah · AE, finance software company · rediscovery (screened in June for an enterprise AE role; may be contacted): closed deals
     alone seen (screen notes, June) · finance buyers seen (same notes) · quota to confirm
   Dana Whitfield · AE, Copperline Payroll (fictional) · professional network, narrow string: closed deals alone to confirm · finance or HR
