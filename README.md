@@ -28,7 +28,9 @@ candidate-interview-brief
 candidate-offer
 candidate-outreach
 candidate-ranking
+candidate-reference-check
 candidate-slate-review
+candidate-sourcing
 domain-engineering-hardware
 hiring-retrospective
 interview-debrief
@@ -52,7 +54,9 @@ role-requirements
 - [`candidate-offer`](skills/candidate-offer/SKILL.md): Take one finalist from the decision to offer to their answer: pre-close what they need and what has changed, check the draft offer against what was agreed and approved, plan the call, prepare for asks and counteroffers without pressure or bluffs, and record the outcome. A person makes the call and sends the offer.
 - [`candidate-outreach`](skills/candidate-outreach/SKILL.md): Draft one cold outreach (initial + follow-up) for one candidate, for a human to review and send, or decide not to contact them.
 - [`candidate-ranking`](skills/candidate-ranking/SKILL.md): Rank candidates for one role into a short slate for the person who decides: engagement gates first, then fit, track record, vetting and location in strict order, each rank with a reason, a risk and a confidence.
+- [`candidate-reference-check`](skills/candidate-reference-check/SKILL.md): Plan, run and write up reference checks on one finalist, with the candidate's agreement: referees who saw the work, the same job-related questions for each, tied to the must-haves and open questions, and notes that keep quotes apart from the checker's read and mark doubts "to confirm". No verdict.
 - [`candidate-slate-review`](skills/candidate-slate-review/SKILL.md): Review a slate already presented when anything changes, candidate side first: keep, watch or pull submission for each person, with why-fit notes and short updates drafted for a human to send.
+- [`candidate-sourcing`](skills/candidate-sourcing/SKILL.md): Plan where one role's candidates are and how to find them: evidence to search for, ranked channels with past applicants first, a market map, broad and narrow search strings, calibration with the hiring manager and stop rules, ending in a short unranked prospect list with each must-have marked seen or to confirm.
 - [`domain-engineering-hardware`](skills/domain-engineering-hardware/SKILL.md): Field knowledge for hardware engineering searches: transfer rules, ownership cues and inflation signals. Loads with the core skills.
 - [`hiring-retrospective`](skills/hiring-retrospective/SKILL.md): Blameless retro of a finished or stalled search: requirements against the hire and the interviewed set, interview signal, funnel and timeline, with at most 3 suggestions.
 - [`interview-debrief`](skills/interview-debrief/SKILL.md): Prepare, run and write up the hiring team's debrief on one candidate after the loop: independent written feedback checked first, a per-must-have evidence grid, discussion by must-have with the largest splits first, and the named decision maker's decision, gaps, dissent and next steps.
@@ -77,7 +81,7 @@ role-requirements
 
 - [`docs/QUALITY_BAR.md`](docs/QUALITY_BAR.md): what a skill must contain before it lands here
 - [`docs/SKILL_NAMING.md`](docs/SKILL_NAMING.md): how skills are named
-- [`docs/SOURCES.md`](docs/SOURCES.md): books and concepts the skills draw on
+- [`docs/SOURCES.md`](docs/SOURCES.md): books and major studies the skills draw on
 
 ## Adding a skill
 
