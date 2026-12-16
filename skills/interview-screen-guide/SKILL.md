@@ -23,14 +23,14 @@ Screens drift: the recruiter reads the resume back, asks what comes to mind, fin
 Use whatever exists. Mark anything missing "to confirm" rather than guessing.
 
 - **The role-requirements profile,** with its version: must-haves with tiers and signal tags (resume or screen), strong-plus items, knockouts. With no profile, build a quick one with role-requirements and mark the guide draft.
-- **Role terms:** start window, location and on-site days, schedule (hours, on-call, travel), engagement type and who employs the hire, the pay band and its basis (salary, OTE or rate) and whether it may be shared, sponsorship, next steps after the screen.
+- **Role terms:** start window, location and on-site days, schedule (hours, on-call, travel), engagement type and who employs the hire, the pay band and its basis (salary, OTE or rate) and whether it may be shared, sponsorship, next steps after the screen. Mark each confirmed (agreed by whoever owns it in the team's process) or as said.
 - **Screen length** (default 30 minutes) and format.
 - Optional: one candidate's resume or candidate-assessment read, for up to 3 candidate-specific checks; a matching `domain-<field>-*` skill for what good evidence sounds like.
 
 ## Outputs
 
 - **One screen guide** in the format below, marked draft until the recruiter accepts it.
-- **Recruiter notes,** kept out of the guide: terms to confirm with the hiring team, items left out and why, resume checks to do before each screen.
+- **Recruiter notes,** kept out of the guide: terms to confirm with the hiring team, items left out and why, resume checks to do before each screen, and any off-limits request from the hiring team with the job-related need behind it.
 
 ## Procedure
 
@@ -39,17 +39,17 @@ Use whatever exists. Mark anything missing "to confirm" rather than guessing.
    - **Start:** when they could start; any notice period.
    - **Location and schedule:** on-site days, hours, on-call or travel, as confirmed.
    - **Engagement:** say it plainly (employee or contract, and of whom) and ask whether it works for them.
-   - **Pay:** ask what they are looking for in this move, on the band's basis. If the band may be shared, share it. If not, check privately and say you will come back on it. With no band, ask and flag the band to confirm. Never ask what they earn now or earned before: it anchors pay, and many places ban the question. If they volunteer it, do not record it.
+   - **Pay:** ask what they are looking for in this move, on the band's basis. If the band may be shared, share it. If not, or if there is no band yet, check privately or flag it, and if asked say: "I'll confirm the range and come back to you." Never ask what they earn now or earned before: it anchors pay, and many places ban the question. If they volunteer it, do not record it.
    - **Work authorization:** the same two questions for everyone: "Are you authorized to work in <country>? Will you now or in the future need sponsorship?" Nothing about citizenship, nationality or visa details.
-   If a term does not work for them, ask whether it rules the role out, then decide whether to go on.
-3. **Pick the topics.** Every screen-tagged must-have, Critical and High first, plus any knockout the logistics did not cover. Resume-tagged items go in the notes as a resume check before each screen, unless the resume is silent. A 30-minute screen holds about 4 topics of 3 to 4 minutes. To fit, merge items one answer would cover, then drop the lowest tier into the notes for a later round. Strong-plus items go under "If time" and never act as gates.
+   If a term does not work for them, ask whether it rules the role out, then decide whether to go on. If a term is still open (sponsorship, start window), record their answer and say you will confirm.
+3. **Pick the topics.** Every screen-tagged must-have, Critical and High first, plus any knockout the logistics did not cover. Resume-tagged items go in the notes as a resume check before each screen; if one resume is silent, it becomes a candidate-specific check. Budget about 1 minute to open, 4 to 6 for logistics, 3 to 4 for motivation and 2 to 4 to close; topics take 3 to 4 minutes each in what is left (about 4 in 30 minutes, 3 in 20). To fit, merge items one answer would cover, then move the lowest tier to the notes for the team to place in a later round. Strong-plus items go under "If time" and never act as gates; for a language, ask about using it at work, never where they learned it.
 4. **Write each topic:** the must-have, its tier and one line on why it matters, then:
    - **Probe:** one open, past-behavior prompt ("Walk me through the last time you..."). Never name the bar: "We need someone who has owned X; have you?" hands over the answer.
    - **Follow-ups,** 2 or 3, planned and neutral, used when an answer is thin: what they did themselves, what went wrong and what they changed, how they knew it worked. Use them the same way with every candidate.
-   - **Good / thin:** good evidence names the specific work, their own part, a problem and a result with a baseline. Thin evidence is "we" with no own part, vocabulary with no steps, or a number with no baseline.
+   - **Good / thin:** good evidence names the specific work, their own part, a problem and a result (with a baseline where the work has one). Thin evidence is "we" with no own part, vocabulary with no steps, or a number with no baseline.
 5. **Motivation,** 2 or 3 open probes: what draws them to this role, what they want the next role to give them, any timing that affects a decision. Ask about the timing of other processes, not which companies or what they offer.
-6. **Candidate-specific checks** (optional, at most 3), after the core topics: open items from a candidate-assessment read or a resume contradiction. The core topics stay the same for every candidate.
-7. **Close:** confirm back start, location, engagement and their pay expectation; give next steps as confirmed; take their questions. Never promise a term that is not confirmed.
+6. **Candidate-specific checks** (optional, at most 3), after the core topics: open items from a candidate-assessment read, a resume gap or contradiction, or a resume-tagged item the resume does not show. Take their minutes from the "If time" slot; the core topics stay the same for every candidate.
+7. **Close:** confirm back start, location, engagement and their pay expectation; give next steps as confirmed (or say you will come back with them); take their questions. Never promise a term that is not confirmed.
 8. **Off-limits line,** in every guide: ask only about the job; never ask about protected characteristics (age, family, health, religion, origin and similar) or about pay history, and do not follow up or record them if volunteered. Rules on what may be asked vary by location; check local law.
 9. **Self-check and hand off.** Every topic traces to a must-have; no probe leads; nothing unconfirmed is stated as fact; the minutes add up. After the screen, interview-transcript-review reads it against the same must-haves.
 
