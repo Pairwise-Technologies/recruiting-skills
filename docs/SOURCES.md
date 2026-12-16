@@ -4,8 +4,10 @@ Books and concepts that shape the skills in this repo. This is a reading list, n
 
 | Source | Concepts used |
 |---|---|
-| *Who: The A Method for Hiring*, Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies); chronological career audit; asking how a former manager would rate the candidate |
-| *Hire With Your Head*, Lou Adler | Outcomes over responsibilities; most significant accomplishment; peeling back a claim to how and why it was done |
+| *Who: The A Method for Hiring* (2008), Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies), written as the first step, before sourcing; chronological career audit; asking how a former manager would rate the candidate |
+| *Hire With Your Head* (third edition, 2007), Lou Adler | Outcomes over responsibilities; define the job, not the person, and turn "having" requirements (years, degrees, skills lists) into what the person must do (chapter 2); most significant accomplishment; peeling back a claim to how and why it was done |
+| US Office of Personnel Management, ["Job Analysis"](https://www.opm.gov/policy-data-oversight/assessment-and-selection/job-analysis/) (web page) | Job analysis as the foundation for assessment and selection decisions: the job's tasks, the competencies they need and the link between them, which shows job-relatedness |
+| US Equal Employment Opportunity Commission, ["Prohibited Employment Policies/Practices"](https://www.eeoc.gov/prohibited-employment-policiespractices) (web page) | Pre-employment information limited to what is needed to judge whether a person is qualified; an ad seeking "recent college graduates" may discourage people over 40; word-of-mouth recruiting from a mostly uniform workforce can shut others out. US federal rules only, so check local law |
 | *Just Listen*, Mark Goulston | Lowering defenses before asking for facts; finding what a candidate is moving toward, not only away from |
 | Gaucher, Friesen and Kay (2011), *Journal of Personality and Social Psychology*; Castilla and Rho (2023), *Management Science* | Gender-coded wording in job postings: an effect in lab studies, a very small one at scale, so a light wording check, not a lever |
 | Levashina, Hartwell, Morgeson and Campion (2014), "The Structured Employment Interview: Narrative and Quantitative Review of the Research Literature", *Personnel Psychology* | Evidence judged per predefined attribute; probing and note-taking; interviewer behavior as a source of error |
