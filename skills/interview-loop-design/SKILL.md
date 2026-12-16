@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A role has a requirements profile and a screen, and the hiring team needs the interviews after the screen planned so each must-have is assessed by the right person, the same way for every candidate.
 
-**When not to use:** The recruiter screen (interview-screen-guide); designing a take-home or exercise; a brief on one candidate (candidate-interview-brief); reading an interview afterward (interview-transcript-review, interview-feedback); the bar (role-requirements); the verdict (candidate-assessment).
+**When not to use:** The recruiter screen (interview-screen-guide); designing a take-home or exercise (work-sample-design); a brief on one candidate (candidate-interview-brief); reading an interview afterward (interview-transcript-review, interview-feedback); the bar (role-requirements); the verdict (candidate-assessment).
 
 ## Purpose
 
@@ -38,7 +38,7 @@ Use whatever exists. Mark anything missing "to confirm" rather than guessing.
 1. **Check the inputs.** Plan confirmed must-haves only. Logistics, pay and knockouts stay with the screen; when a must-have sits next to one (incident work beside an on-call rule), ask about past work, not availability. A resume-tagged item counts "resume" as its assessor and needs a question only if depth matters.
 2. **Size the loop.** Usually 3 or 4 interviews after the screen, plus any work sample; past about four, each extra interview adds little and costs the candidate time. Rounds of 45 to 60 minutes. Budget 10 to 15 minutes per must-have, about 10 for the open and the candidate's questions, and 5 for a candidate-specific slot, so a round holds 2 or 3 must-haves.
 3. **Map coverage.** Give each must-have the interviewer best placed to judge it. Give each Critical item a second interviewer with a different question where the time allows. If the plan does not fit, drop a second assessor first, then merge items one answer covers, then move the lowest tier to the notes; never drop a Critical item silently. Strong-plus items get a fixed slot if the minutes allow, never a gate.
-4. **Place the work sample, if used,** without designing it: name the must-haves it shows, count it as one assessor for them, add its time to the candidate's total, and put it in or before the round that discusses it.
+4. **Place the work sample, if used,** without designing it (work-sample-design does that): name the must-haves it shows, count it as one assessor for them, add its time to the candidate's total, and put it in or before the round that discusses it.
 5. **Write each kit** before any interview:
    - **Focus:** the must-haves this interviewer owns, and what to leave to whom.
    - **Questions,** 1 or 2 per must-have, open and about past behavior. Naming the topic is fine ("a deal that stalled"); naming the bar or the answer you hope for ("did you multi-thread?") is leading. A hypothetical only where the profile does not need direct experience; mark its answer inferred.
