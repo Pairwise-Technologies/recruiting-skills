@@ -117,4 +117,4 @@ Rules on what may be asked in a screen vary by location; check local law.
 
 ## Provenance
 
-Adapted from the structured-interview research in `docs/SOURCES.md` (Levashina et al. 2014; Schmidt and Hunter 1998 with Sackett et al. 2022; Google re:Work structured interviewing guide) and the role-requirements profile format, turned into a pre-screen guide; written for issue 6; not yet run by an operator on a live screen; not a bulk AI pack.
+Adapted from the structured-interview research in `docs/SOURCES.md` (Levashina et al. 2014; Schmidt and Hunter 1998 with Sackett et al. 2022; Google re:Work structured interviewing guide) and the role-requirements profile format, turned into a pre-screen guide; written for issue 6; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
