@@ -32,7 +32,11 @@ domain-engineering-hardware
 hiring-retrospective
 interview-debrief
 interview-feedback
+interview-loop-design
+interview-screen-guide
 interview-transcript-review
+interview-work-sample-design
+role-intake
 role-job-description
 role-requirements
 ```
@@ -51,7 +55,11 @@ role-requirements
 - [`hiring-retrospective`](skills/hiring-retrospective/SKILL.md): Blameless retro of a finished or stalled search: requirements against the hire and the interviewed set, interview signal, funnel and timeline, with at most 3 suggestions.
 - [`interview-debrief`](skills/interview-debrief/SKILL.md): Prepare, run and write up the hiring team's debrief on one candidate after the loop: independent written feedback checked first, a per-must-have evidence grid, discussion by must-have with the largest splits first, and the named decision maker's decision, gaps, dissent and next steps.
 - [`interview-feedback`](skills/interview-feedback/SKILL.md): Turn notes or a transcript from one interview into paste-ready feedback: evidence per requirement, concerns tied to quotes, next-round topics, and a check of the writer's own rating against the evidence.
+- [`interview-loop-design`](skills/interview-loop-design/SKILL.md): Design one role's interview loop after the recruiter screen: rounds, which interviewer assesses each must-have (at least one, at most about two), and per-interviewer questions, planned follow-ups and weak, adequate and strong anchors written before any interview.
+- [`interview-screen-guide`](skills/interview-screen-guide/SKILL.md): Before a recruiter screen, turn the role's must-haves into a guide: logistics first, then one topic per must-have with an open probe, planned follow-ups and what good evidence sounds like. Topics, not a script.
 - [`interview-transcript-review`](skills/interview-transcript-review/SKILL.md): Extract the evidence from one screen or interview transcript against a role-requirements profile: what was shown, claimed or never asked, and how the interview was run. No verdict.
+- [`interview-work-sample-design`](skills/interview-work-sample-design/SKILL.md): Design one role's work sample (take-home, live exercise or past-work walkthrough) for 1 to 3 must-haves: a task on invented or public data, a tested time limit, written instructions and weak, adequate and strong review criteria, fixed before any candidate sees it.
+- [`role-intake`](skills/role-intake/SKILL.md): Question guide for the recruiter's kickoff meeting with the hiring manager on one new role, ending in structured intake notes: outcomes, owned problems, the work behind each requirement, genuine knockouts, decision makers, timing and open items. Notes only; the bar stays with role-requirements.
 - [`role-job-description`](skills/role-job-description/SKILL.md): Write a public job description from a role-requirements profile: the work and outcomes first, a short required list that traces to the profile, and only the sections the inputs support.
 - [`role-requirements`](skills/role-requirements/SKILL.md): Break a role into mission, outcomes and a tiered requirements profile, with knockouts and open questions, before reading candidates; update it as confirmed feedback arrives.
 

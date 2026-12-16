@@ -25,7 +25,7 @@ Define success for the role first, then turn it into a requirements profile that
 
 Use whatever exists. Mark anything missing as open rather than guessing.
 
-- Job description, intake or kickoff notes.
+- Job description, intake or kickoff notes (role-intake writes these).
 - Hiring-team feedback. A confirmed change to the role wins over the description; note the conflict. A reaction to one candidate calibrates tiers but is not a rule (see Update an existing profile).
 - **Employment model:** in-house, agency direct-hire, agency contract, or other. Eligibility rules depend on it.
 - Engagement facts: location and on-site days, comp range and structure, duration for contracts, any client-agreement rules (cooldowns, tenure caps, non-solicits).

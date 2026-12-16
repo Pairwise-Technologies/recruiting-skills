@@ -13,7 +13,7 @@ description: >-
 
 **When to use:** A recruiter has something about a candidate and a role, and wants a structured read of fit before spending outreach, screen or interview time.
 
-**When not to use:** Building the role profile (use role-requirements); bulk ranking without per-candidate evidence; writing an interview guide.
+**When not to use:** Building the role profile (use role-requirements); bulk ranking without per-candidate evidence; writing an interview guide (for a recruiter screen, use interview-screen-guide; for the interviews after the screen, use interview-loop-design).
 
 ## Purpose
 
@@ -22,7 +22,7 @@ Apply the role's profile to one candidate so the read is consistent, cites evide
 ## Inputs
 
 - **Role profile** from role-requirements. If none exists, build a quick one with that skill first and mark it draft.
-- **Candidate evidence, any subset:** resume, LinkedIn profile, list of roles and companies, screen notes or transcript, work samples, a recruiter's paragraph. Nothing is required except some text about the person.
+- **Candidate evidence, any subset:** resume, LinkedIn profile, list of roles and companies, screen notes or transcript, work samples and their review notes (interview-work-sample-design), a recruiter's paragraph. Nothing is required except some text about the person.
 - For a screen or interview transcript, run interview-transcript-review first (coverage, evidence with its basis, interview checks), then use its debrief as evidence here. A quote it marks disputed is not evidence.
 - Optional operator context: comp expectations, relocation stance, referral, prior conversations.
 - Optional: a matching `domain-<field>-*` skill for field-specific inflation signals and ownership cues.

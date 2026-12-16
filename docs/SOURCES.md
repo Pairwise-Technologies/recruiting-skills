@@ -4,68 +4,15 @@ Books and concepts that shape the skills in this repo. This is a reading list, n
 
 | Source | Concepts used |
 |---|---|
-| *Who: The A Method for Hiring*, Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies); chronological career audit; asking how a former manager would rate the candidate |
-| *Hire With Your Head*, Lou Adler | Outcomes over responsibilities; most significant accomplishment; peeling back a claim to how and why it was done |
+| *Who: The A Method for Hiring* (2008), Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies), written as the first step, before sourcing; chronological career audit; asking how a former manager would rate the candidate |
+| *Hire With Your Head* (third edition, 2007), Lou Adler | Outcomes over responsibilities; define the job, not the person, and turn "having" requirements (years, degrees, skill lists) into what the person must do; most significant accomplishment; peeling back a claim to how and why it was done |
 | *Just Listen*, Mark Goulston | Lowering defenses before asking for facts; finding what a candidate is moving toward, not only away from |
 | Gaucher, Friesen and Kay (2011), *Journal of Personality and Social Psychology*; Castilla and Rho (2023), *Management Science* | Gender-coded wording in job postings: an effect in lab studies, a very small one at scale, so a light wording check, not a lever |
-| Levashina, Hartwell, Morgeson and Campion (2014), "The Structured Employment Interview: Narrative and Quantitative Review of the Research Literature", *Personnel Psychology* | Evidence judged per predefined attribute; probing and note-taking; interviewer behavior as a source of error |
-| *Noise*, Daniel Kahneman, Olivier Sibony and Cass Sunstein | Independent judgments before group discussion; one strong impression coloring every axis |
+| Levashina, Hartwell, Morgeson and Campion (2014), "The Structured Employment Interview: Narrative and Quantitative Review of the Research Literature", *Personnel Psychology* | Evidence judged per predefined attribute; probing and note-taking; interviewer behavior as a source of error; follow-ups planned in advance, neutral, and used the same way for every candidate |
+| Schmidt and Hunter (1998), "The Validity and Utility of Selection Methods in Personnel Psychology", *Psychological Bulletin*; Sackett, Zhang, Berry and Lievens (2022), "Revisiting Meta-Analytic Estimates of Validity in Personnel Selection", *Journal of Applied Psychology* | Structured interviews predict job performance better than unstructured ones; the 2022 re-analysis lowers the classic estimates but keeps structured interviews at the top |
+| *Noise*, Daniel Kahneman, Olivier Sibony and Cass Sunstein | Independent judgments before group discussion; one strong impression coloring every axis; structure in hiring (chapter 24): separate assessments, rated independently, with the overall judgment delayed, and little gain from interviews past about the fourth; group outcomes swing on who speaks first (chapter 8); in the decision meeting, take each assessment as its own item, show all ratings at once and spend longer where views split (chapter 25) |
 | Koenecke et al. (2020), "Racial disparities in automated speech recognition", *PNAS* | Speech-to-text errors differ by speaker, so check transcript quotes before acting on them |
-| US Office of Personnel Management (2008), [*Structured Interviews: A Practical Guide*](https://www.opm.gov/policy-data-oversight/assessment-and-selection/structured-interviews/guide.pdf) | Appendix D: each panel member rates on their own, without discussion, then panelists compare notes, explore the basis for discrepancies and reach a consensus rating, with candidate statements recorded to support ratings; one member coordinates and documents the process. Appendix H: any change to an individual rating during the consensus discussion is initialed. Notes document the reasoning for each rating and support the employment decision |
-| *Noise* (2021), Daniel Kahneman, Olivier Sibony and Cass Sunstein, chapters 8, 21 and 25 | Group outcomes swing on who speaks first or carries the most influence (chapter 8); estimate-talk-estimate: separate silent estimates, then reasons, then a new estimate (chapter 21); in the decision meeting, take each assessment as its own item, show everyone's rating at once before discussion, spend longer where views split, and delay the overall judgment (chapter 25) |
-| *Wiser: Getting Beyond Groupthink to Make Groups Smarter* (2015), Cass Sunstein and Reid Hastie | Groups can amplify their members' errors instead of correcting them; leaders draw out information by staying quiet and letting other members talk (conclusion) |
-| [interview-kit](https://github.com/shawnpang/startup-founder-skills/tree/main/skills/interview-kit) skill in startup-founder-skills, Shawn Pang (MIT; itself adapted from the [interview-system-designer](https://github.com/alirezarezvani/claude-skills/tree/main/engineering/skills/interview-system-designer) skill in claude-skills, Alireza Rezvani, MIT) | Interviewers score on their own before the debrief, so no senior opinion anchors the rest; the debrief spends its time on the scores that diverge, on evidence rather than impressions; "culture fit" needs specific behavioral evidence. Reworded, not copied; notice below |
-
-## Adapted material
-
-`skills/interview-debrief` adapts ideas from the interview-kit skill named above. Its license notice:
-
-```
-MIT License
-
-Copyright (c) 2025 Shawn Pang
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-interview-kit is itself adapted from the interview-system-designer skill in claude-skills by Alireza Rezvani. Its license notice:
-
-```
-MIT License
-
-Copyright (c) 2025 Alireza Rezvani
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
+| Campion, Palmer and Campion (1997), "A Review of Structure in the Selection Interview", *Personnel Psychology* | The components of interview structure: questions from job analysis, the same questions for every candidate, limited and planned prompting, anchored rating scales, notes, several interviewers, no discussion between interviews, interviewer training |
+| US Office of Personnel Management (2008), *Structured Interviews: A Practical Guide* | The same questions in the same order, a common rating scale and the same time for every candidate; probes planned before the interview and kept similar across candidates; interviewer training and detailed notes; the same interviewers across candidates where feasible; each panel member rates independently before any discussion, then the panel explores the reasons for differences, and any rating changed in that discussion is recorded |
+| Roth, Bobko and McFarland (2005), "A Meta-Analysis of Work Sample Test Validity: Updating and Integrating Some Classic Literature", *Personnel Psychology* | Work samples predict performance less well than the classic estimate suggested, so a sample is one input among several; they suit skills a hire needs on entry |
+| *Wiser: Getting Beyond Groupthink to Make Groups Smarter* (2015), Cass Sunstein and Reid Hastie | Groups can amplify their members' errors instead of correcting them; leaders draw out what others know by speaking last |
