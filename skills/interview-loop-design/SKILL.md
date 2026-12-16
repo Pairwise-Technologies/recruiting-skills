@@ -48,7 +48,7 @@ Use whatever exists. Mark anything missing as "to confirm" rather than guessing.
 7. **Keep authenticity and identity checks separate** from must-have evidence. Interviewers tag each answer's basis (verified: walked through in specific detail, not fact-checked; or claimed) and note contradictions with the resume or screen on their own line, never inside a must-have score; candidate-assessment makes the authenticity call. Checking that the interviewee is the applicant is a process step the hiring company owns, run the same way for everyone, never guessed from appearance, voice, accent or name, and never part of a score.
 8. **Prep the interviewers.** Send each the kit and the profile ahead of time. Before the first candidate, a short session: the recruiter or hiring manager writes one short sample answer per kit and everyone reads it against the anchors, so they read them the same way; the never-ask list; take notes of what the candidate said and did, with short quotes.
 9. **Scores are written independently before discussion.** Each interviewer writes notes and their own score on the process's scale (if it has none: not asked, weak, adequate or strong per must-have), against their anchors, before any discussion and before reading anyone else's feedback. Combining scores, discussion and the decision belong to the hiring team.
-10. **Add the never-ask list and the local-law line** to every kit, in full. Never ask: age or birth year; marital or family status, children, pregnancy or childcare; religion; health, medical history or disability; national origin, citizenship, nationality, ancestry or native language; race or ethnicity; sex, gender identity or sexual orientation; arrest or criminal record; military or veteran status; salary history or current pay. If a candidate volunteers any of these, do not follow up and do not record it. Rules on what may be asked in an interview vary by location; check local law. This skill gives no legal advice beyond that line.
+10. **Add the never-ask list and the local-law line** to every kit, in full. Never ask: age or birth year; marital or family status, children, pregnancy or childcare; religion; health, medical history or disability; national origin, citizenship, nationality, ancestry or native language; race or ethnicity; sex, gender identity or sexual orientation; arrest or criminal record; military or veteran status; salary history or current pay (banned in many places). If a candidate volunteers any of these, do not follow up and do not record it. Rules on what may be asked in an interview vary by location; check local law. This skill gives no legal advice beyond that line.
 11. **Self-check and stop.** Every confirmed must-have has 1 or 2 assessors; every core question is open and traces to a must-have; every interview-assessed must-have has anchors; the minutes add up in every round; no question is leading or asks a never-ask item; no pay figure anywhere. Hand the plan to the recruiter. Later, interview-transcript-review can take a kit's focus as what the interview was meant to cover, and candidate-interview-brief can take the rounds as its stage plan.
 
 ## Output format
@@ -70,28 +70,32 @@ Kit: <interviewer> · <min>: <minutes per segment>
 
 ## Worked synthetic example
 
-**Role (synthetic):** Electrical Engineer II at Example Robotics Co. (fictional), profile v2, confirmed. Must-haves: owned design and bring-up of a power board (Critical); bench debug (High); schematic capture (High, resume); validation test plans (Medium); bring-up with firmware engineers (Medium). Strong-plus: motor-drive safety standards. Panel: the hiring manager, a senior electrical engineer, a firmware lead. A bench work sample is used for debug.
+**Role (synthetic):** Senior Backend Engineer, payments platform, at Example Ledger Co. (fictional), profile v1, confirmed. Must-haves: owned a production service that moves money, end to end (Critical); distributed systems design (Critical); led production incident response (High); code review and testing strategy (High); mentoring mid-level engineers (Medium); scoping with product and compliance partners (Medium); a typed backend language (Medium, resume). The on-call rule (one week in six) is a knockout the screen settles. Strong-plus: payments domain knowledge. Panel: the hiring manager, a staff engineer, a product manager. A take-home is the work sample for distributed systems design.
 
 ```
-DRAFT · Interview loop: Electrical Engineer II · profile v2 · loop v1 · 3 interviews, 45 min each · candidate total 135 min plus the sample
-Rounds: 1. Hiring manager: power board ownership; test plans   2. Senior EE: power board design choices; schematic depth
-  Work sample, if used: bench debug, after round 2, reviewed after round 3   3. Firmware lead: firmware bring-up; discusses the sample
-Coverage: power board (Critical): hiring manager, senior EE · bench debug (High): work sample · schematic capture (High): resume,
-  depth merged into the senior EE's design question · test plans (Medium): hiring manager · firmware bring-up (Medium): firmware lead
-Kit: Hiring manager · 45 min: open 5 · power board 15 · test plans 12 · slot 5 · their questions 8
-  Focus: power board ownership; test plans. Leave design choices and schematics to the senior EE, debug to the sample.
-  Power board: Q: Walk me through the last board you took from schematic to working hardware.
-    Follow-ups: Which decisions were yours alone? What failed at bring-up, and what did you change? How did you know it met spec?
-    Weak: "we designed it", block-diagram terms, no failure | Adequate: own part named, one bring-up problem and its fix
-    | Strong: own design choices with reasons, a failure traced to root cause, a measured result against spec
-  Test plans: Q: Tell me about a test plan you wrote that caught a problem before production.
-    Follow-ups: What did you leave out, and why? What did the results change?
-    Weak: ran someone else's plan | Adequate: wrote it, says what it covered | Strong: explains coverage choices, names the defect and the change
-  Strong-plus: none here (safety standards sit with the senior EE)   Candidate-specific: empty slot, up to 2
+DRAFT · Interview loop: Senior Backend Engineer · profile v1 · loop v1 · 3 interviews, 60 / 60 / 45 min · candidate total 165 min plus the take-home
+Rounds: 1. Hiring manager, 60: owned service; incident response; mentoring   Work sample, if used: distributed systems, after round 1
+  2. Staff engineer, 60: owned service (design choices); discusses the sample; code review and testing, with typed-language depth   3. Product manager, 45: scoping; payments domain (strong-plus slot)
+Coverage: owned service (Critical): hiring manager, staff engineer · distributed systems (Critical): work sample · incident response (High): hiring manager
+  · code review and testing (High): staff engineer · mentoring (Medium): hiring manager · scoping (Medium): product manager · typed language (Medium, resume): resume, depth in round 2
+Kit: Hiring manager · 60 min: open 5 · owned service 15 · incident response 15 · mentoring 12 · slot 5 · their questions 8
+  Focus: owned service, incidents, mentoring. Leave design choices and code to the staff engineer, scoping to the product manager.
+  Owned service: Q: Walk me through a production service you owned where a mistake would have cost money.
+    Follow-ups: Which decisions were yours alone? What went wrong after launch, and what did you change? How did you know it worked?
+    Weak: "we built it", own part unclear, no problem | Adequate: own part named, one production problem and its fix
+    | Strong: own decisions with reasons, a failure traced to root cause, a result against a baseline (errors or reconciliation breaks)
+  Incident response: past incidents only; the screen settled the on-call rule, so never ask about availability.
+    Q: Tell me about the last serious production incident where you led the response.
+    Follow-ups: What did you do yourself in the first hour? What was the cause, and what changed afterward? How did you know it held?
+    Weak: was present while someone else led | Adequate: led it; own actions, a cause and a fix
+    | Strong: own decisions under time pressure, mitigation before root cause, a follow-up change with evidence it held
+  Mentoring: Q: Tell me about a mid-level engineer you mentored over several months.  Follow-ups: What did you do yourself? What did not work, and what did you change? How did you know they grew?
+    Weak: general statements, no one specific | Adequate: a specific engineer and goal, one change | Strong: approach adjusted when it did not work, an observable outcome
+  Strong-plus: none here (payments domain is a fixed slot in round 3)   Candidate-specific: empty slot, up to 2
   (basis tag, notes-and-score line, never-ask list in full, local-law line, as in the format)
 ```
 
-**Recruiter notes:** the senior EE's power-board question asks about design trade-offs, not the same walkthrough. Kits for rounds 2 and 3 follow the same pattern.
+**Recruiter notes:** distributed systems rests on the take-home alone: the staff round already holds 3 items, so its second assessor was dropped (step 3). Staff round: open 5 · design choices 15 · sample discussion 15 · code 12 · slot 5 · their questions 8. Product manager round: open 5 · scoping, product side 12 · scoping, compliance side 12 · payments domain 5 · slot 5 · their questions 6. The take-home's review comes after round 2's discussion. Kits for rounds 2 and 3 follow the same pattern.
 
 ## Failure modes / edge cases
 
@@ -113,4 +117,4 @@ Kit: Hiring manager · 45 min: open 5 · power board 15 · test plans 12 · slot
 
 ## Provenance
 
-Adapted from Campion, Palmer and Campion (1997), Levashina et al. (2014), the US OPM structured interview guide (2008), Sackett et al. (2022) and *Noise* (2021), and from the interview-kit skill in startup-founder-skills (MIT; notice in `docs/SOURCES.md`), with its numeric scale, comp benchmarking and take-home design dropped and a two-assessor cap, never-ask list and separate authenticity checks added; written for issue 6; not yet run by an operator on a live loop; not a bulk AI pack.
+Adapted from the structured-interview sources in `docs/SOURCES.md` and the interview-kit skill in startup-founder-skills (MIT; notice in `docs/SOURCES.md`), with its numeric scale, comp benchmarking and take-home design dropped and a two-assessor cap, never-ask list and separate authenticity checks added; written for issue 6; not yet run by an operator on a live loop; QUALITY_BAR; not a bulk AI pack.
