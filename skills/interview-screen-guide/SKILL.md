@@ -1,14 +1,11 @@
 ---
 name: interview-screen-guide
 description: >-
-  Turn a role's must-haves into a guide for a recruiter screen: logistics
-  first (start and notice, location, schedule, engagement type, pay or rate
-  expectations against the confirmed band, the neutral work-authorization
-  question), then topics with open probes, planned follow-ups, what good
-  evidence sounds like, motivation checks, terms to confirm and a never-ask
-  list. Use before a recruiter screen. Works for any role and employment
-  model. Topics and probes, not a script. Not for reading the screen
-  afterward (use interview-transcript-review or interview-feedback).
+  Turn a role's must-haves into a recruiter-screen guide: logistics first
+  (start, location, schedule, engagement, pay expectations against the
+  confirmed band, neutral work authorization), then topics with open probes,
+  what good evidence sounds like, motivation checks, terms to confirm and a
+  never-ask list. Use before a screen. Any role. Topics, not a script.
 ---
 
 # interview-screen-guide
@@ -19,7 +16,7 @@ description: >-
 
 ## Purpose
 
-Screens drift: the recruiter reads the resume back, asks whatever comes to mind, learns about a dealbreaker in minute 25, and leaves with "seemed strong". This skill puts the terms that can end a process first, then gives each screen-tagged must-have an open probe, planned follow-ups and a picture of good evidence. It fills the gap candidate-interview-brief leaves (that skill writes no interview script), and gives interview-transcript-review a coverage list to check against. Assistive only: the recruiter runs the screen, may change any part of the guide, and decides what happens next. The guide gives no verdict and contacts no one.
+Screens drift: the recruiter reads the resume back, asks whatever comes to mind, learns about a dealbreaker in minute 25, and leaves with "seemed strong". This skill puts the terms that can end a process first, then gives each screen-tagged must-have an open probe, planned follow-ups and a picture of good evidence. It fills the gap candidate-interview-brief leaves (that skill writes no interview script); interview-transcript-review then maps coverage against the same screen-tagged must-haves. Assistive only: the recruiter runs the screen, may change any part of the guide, and decides what happens next. The guide gives no verdict and contacts no one.
 
 ## Inputs
 
@@ -33,7 +30,7 @@ Use whatever exists. Mark anything missing as "to confirm" rather than guessing.
 ## Outputs
 
 - **One screen guide** in the format below, marked draft until the recruiter accepts it.
-- **Recruiter notes,** kept out of the guide: terms still to confirm with the hiring team, items left out and why, topics that did not fit the time.
+- **Recruiter notes,** given separately and never inside the guide: terms still to confirm with the hiring team, items left out and why, topics that did not fit the time.
 
 ## Procedure
 
@@ -42,8 +39,8 @@ Use whatever exists. Mark anything missing as "to confirm" rather than guessing.
    - **Start and notice:** when they could start; any notice period.
    - **Location and on-site:** the on-site days, region or remote rule as confirmed; for on-site work, commute or relocation stance.
    - **Schedule:** hours, shifts, travel or on-call as confirmed.
-   - **Engagement type:** state it plainly (employee or contract, through whom, and salary or rate); ask whether it works for them.
-   - **Pay or rate expectations:** ask what they are looking for in this move, on the same basis as the band, and check it against the confirmed band. If the band is approved to share, share it and ask whether it works. If it is confirmed but not approved to share, check privately; if asked, say you will come back once it can be shared. With no confirmed band, ask the expectation and flag the band to confirm; never invent one. Never ask what they earn now or earned before; if they volunteer it, do not record it, and return to expectations.
+   - **Engagement type:** state it plainly (employee or contract, through whom, and the pay basis, salary or hourly; give a figure only if the band may be shared); ask whether it works for them.
+   - **Pay or rate expectations:** ask what they are looking for in this move, on the same basis as the band, and check it against the confirmed band. If the band is approved to share, share it and ask whether it works. If it is confirmed but not approved to share, check privately; if asked, say you will come back once it can be shared. With no confirmed band, ask the expectation and flag the band to confirm; never invent one. Never ask what they earn now or earned before (banned in many places, and the answer anchors pay); if they volunteer it, do not record it, and return to expectations.
    - **Work authorization:** only this, in the same words for every candidate: "Are you legally authorized to work in <country>? Will you now or in the future need sponsorship for employment visa status?" Record yes or no. Never ask about citizenship, nationality, origin or visa details. If the role carries an export-control or clearance rule, write no question for it here: flag it so the hiring company supplies approved wording.
    If an item does not fit, the recruiter says so plainly and asks whether it rules the role out for them, then decides whether to continue.
 3. **Pick the topics.** Every screen-tagged must-have, Critical and High first, plus any knockout the logistics did not cover. Skip resume-tagged items unless the resume is silent or contradicts itself; in a guide for all candidates, list them in the notes as a resume check before each screen. Strong-plus items go under "if time" and never act as gates; draft items stay out and go in the notes. To fit the time, first merge items one answer would cover, then drop the lowest tier; what does not fit goes in the notes as a topic for a later round.
@@ -55,17 +52,17 @@ Use whatever exists. Mark anything missing as "to confirm" rather than guessing.
 5. **Motivation checks,** 2-3 open probes: what draws them to this role, what they want the next move to give them (toward, not only away from), why now, and any timing that would affect a decision. Ask about the timing of other processes, never which companies or what they offer. Do not probe personal reasons for a move.
 6. **Candidate-specific checks** (optional, at most 3): open items from a candidate-assessment read, or a resume contradiction, asked after the core topics. The core topics stay the same for every candidate in the round.
 7. **Close:** confirm back what was heard (start, location, engagement type, their pay expectation, and the band only if it may be shared), give next steps as confirmed, then take the candidate's questions. Never promise a term the role has not confirmed.
-8. **Add the never-ask list and the local-law line** to every guide, as in the format below. Rules on what may be asked in a screen vary by location; the reader should check local law. This skill gives no legal advice beyond that line.
+8. **Add the never-ask list and the local-law line** to every guide, in full. Never ask: age or birth year; marital or family status, children, pregnancy or childcare; religion; health, medical history or disability; national origin, citizenship, nationality, ancestry or native language; race or ethnicity; sex, gender identity or sexual orientation; arrest or criminal record; military or veteran status; salary history or current pay. If the candidate volunteers any of these, do not follow up and do not record it. Rules on what may be asked in a screen vary by location; the reader should check local law. This skill gives no legal advice beyond that line.
 9. **Self-check:** every topic traces to a must-have; no probe leads; no salary-history, current-pay or protected-characteristic question anywhere; no unconfirmed term stated as fact; the minutes add up.
-10. **Hand it to the recruiter and stop.** After the screen, interview-transcript-review reads the transcript and interview-feedback drafts the feedback, using the guide's topics as the coverage list.
+10. **Hand it to the recruiter and stop.** After the screen, interview-transcript-review maps coverage against the same screen-tagged must-haves, and interview-feedback drafts the feedback.
 
 ## Output format
 
 ```
 DRAFT · Screen guide: <role> · profile <version> · <length>, <format> · <candidate label or all candidates>
 Open (1 min): who you are, the plan for the call, how long.
-Logistics (first, <n> min): one line each, <question> | role: <confirmed term or to confirm>
-  Start and notice / Location / Schedule / Engagement / Pay or rate / Work authorization
+Logistics (first, <n> min): start and notice, location, schedule, engagement, pay or rate,
+  work authorization; one line each: <question> | role: <confirmed term or to confirm>
 Topics (<n> min):
   <n>. <must-have> (<tier>): <why>
      Probe: ...  Follow-ups: ...  Good: ... | Thin: ...
@@ -73,31 +70,25 @@ Topics (<n> min):
 Motivation (<n> min): <2-3 probes>
 Candidate-specific (optional): <up to 3>
 Close (<n> min): confirm back <terms>; next steps; their questions.
-Never ask: age or birth year; marital or family status, children, pregnancy or
-  childcare; religion; health, medical history or disability; national origin,
-  citizenship, nationality, ancestry or native language; race or ethnicity; sex,
-  gender identity or sexual orientation; salary history or current pay. If the
-  candidate volunteers any of these, do not follow up and do not record it.
+Never ask: <the full list from step 8, including salary history or current pay>
 Rules on what may be asked in a screen vary by location; check local law.
 ```
 
-Then, separately and never inside the guide: `Recruiter notes:` lines.
-
 ## Worked synthetic example
 
-**Role (synthetic):** Electrical Engineer II at Example Robotics Co. (fictional), designing motor-drive boards for warehouse robots. Profile v2, confirmed. Screen-tagged must-haves: owned design and bring-up of a power board (Critical); bench debug (High); validation test plans (Medium); bring-up with firmware engineers (Medium). Resume-tagged: schematic capture (High); design for manufacture (Medium). Strong-plus: motor-drive safety standards. Terms: employee, on site 4 days a week at the main lab, day hours with some evening support during production builds, start within 8 weeks, confirmed salary band approved to share, no sponsorship, next step a hiring-manager interview. 30-minute video screen. A candidate-assessment read on Jordan Example (synthetic) left one open item: the title is Test Engineer, but the summary claims power-stage design.
+**Role (synthetic):** Electrical Engineer II at Example Robotics Co. (fictional), designing motor-drive boards for warehouse robots. Profile v2, confirmed. Screen-tagged must-haves: owned design and bring-up of a power board (Critical); bench debug (High); validation test plans (Medium); bring-up with firmware engineers (Medium). Resume-tagged: schematic capture (High); design for manufacture (Medium). Strong-plus: motor-drive safety standards. Terms: employee, on site 4 days a week at the main lab, day hours with some evening support during production builds, start within 8 weeks, confirmed salary band approved to share, no sponsorship, next step a hiring-manager interview. 20-minute video screen. A candidate-assessment read on Jordan Example (synthetic) left one open item: the title is Test Engineer, but the summary claims power-stage design.
 
 ```
-DRAFT · Screen guide: Electrical Engineer II · profile v2 · 30 min, video · Jordan Example
+DRAFT · Screen guide: Electrical Engineer II · profile v2 · 20 min, video · Jordan Example
 Open (1 min): name, role, plan: terms first, then your work, then your questions.
-Logistics (first, 6 min):
+Logistics (first, 5 min):
   Start and notice: When could you start? Any notice period? | role: within 8 weeks
   Location: On site 4 days a week at the main lab. How does that work for you? | role: confirmed
   Schedule: Day hours, some evening support in production builds. Any issue? | role: confirmed
-  Engagement: Full-time employee of Example Robotics Co. Does that suit you? | role: confirmed
+  Engagement: Full-time, salaried employee of Example Robotics Co. Does that suit you? | role: confirmed
   Pay: What are you looking for in this move? Then share the band. | role: band on file, shareable
   Work authorization: the two-part question, <country> = the US | role: no sponsorship
-Topics (15 min):
+Topics (8 min):
   1. Owned design and bring-up of a power board (Critical): year-one outcome is a new drive board in production.
      Probe: Walk me through the last board you took from schematic to working hardware.
      Follow-ups: Which parts were yours alone? What failed at bring-up, and what did you change? How did you know it met spec?
@@ -106,35 +97,28 @@ Topics (15 min):
      Probe: Tell me about a board problem that took more than a day to find.
      Follow-ups: What did you measure first, and why? What did you hand to firmware, and what did you keep?
      Good: the instrument, the signal, the wrong first guess, the root cause. | Thin: a tool list, or "firmware found it".
-  3. Validation test plans (Medium):
-     Probe: Walk me through a test plan you wrote for a board.
-     Follow-ups: What did you leave out, and why? What did the results change?
-     Good: conditions covered, the script or rig they built, a result that changed the design. | Thin: ran someone else's plan.
   If time: motor-drive safety standards (strong-plus, not a gate).
-Motivation (4 min): What draws you to this role? What should your next role give you that this one doesn't? Any timing we should know about?
-Candidate-specific: Your title is Test Engineer and your summary mentions power-stage design. How did that work split?
-Close (4 min): confirm start, on-site days, employee role, pay against band; next is a hiring-manager interview; your questions.
-Never ask: (the full list from the format above)
+Motivation (2 min): What draws you to this role? What should your next role give you that this one doesn't? Any timing we should know about?
+Candidate-specific (1 min): Your title is Test Engineer and your summary mentions power-stage design. How did that work split?
+Close (3 min): confirm start, on-site days, employee role, pay against band; next is a hiring-manager interview; your questions.
+Never ask: (the full list from step 8)
 Rules on what may be asked in a screen vary by location; check local law.
 ```
 
-**Recruiter notes:** schematic capture and design for manufacture skipped: resume-tagged and shown on the resume. Firmware bring-up merged into topic 2, because one answer covers both. "Some evening support" is not defined further in the confirmed terms; confirm how often with the hiring team before saying more.
+**Recruiter notes:** schematic capture and design for manufacture skipped: resume-tagged and shown on the resume. Firmware bring-up merged into topic 2, because one answer covers both. Validation test plans (Medium) dropped to fit 20 minutes; carry it to the hiring-manager interview. "Some evening support" is not defined further in the confirmed terms; confirm how often with the hiring team before saying more.
 
 ## Failure modes / edge cases
 
 - Logistics left to the end, so a dealbreaker surfaces after 25 minutes of topics.
 - Probes that name the bar, so the candidate hears the wanted answer and gives it.
 - Probing one candidate hard and another lightly, so screens stop being comparable.
-- Asking current or past pay "to calibrate", or writing it down when volunteered.
-- Work authorization asked as "where are you from?" or "what visa are you on?".
 - Treating the guide as a rigid script: probes keep screens comparable, but the recruiter still listens and follows the thread.
-- Stating a term the role has not confirmed, then walking it back.
 - Treating a strong-plus item as a gate, or a hypothetical answer as shown experience.
 
 ## Forever don'ts
 
 - Never contact, schedule, advance or reject a candidate from this skill; the recruiter runs the screen and decides.
-- Never include salary-history or current-compensation questions.
+- Never include salary-history or current-compensation questions (banned in many jurisdictions).
 - Never ask about protected characteristics, or about citizenship, nationality or origin; work authorization uses only the neutral two-part question.
 - Never invent role terms, a pay band or must-haves; write "to confirm".
 - No numeric scores; no production scoring internals.
@@ -142,4 +126,4 @@ Rules on what may be asked in a screen vary by location; check local law.
 
 ## Provenance
 
-Built to the scope reviewers agreed for the recruiter-screen guide named in the first skills review (logistics first, open probes, no leading questions, motivation checks); probe, follow-up and evidence rules adapted from the structured-interview research and practice in `docs/SOURCES.md`; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
+Adapted from the structured-interview research in `docs/SOURCES.md` (Levashina et al. 2014; Schmidt and Hunter 1998 with Sackett et al. 2022; Google re:Work structured interviewing guide) and the role-requirements profile format, turned into a pre-screen guide; written for issue 6; not yet run by an operator on a live screen; not a bulk AI pack.
