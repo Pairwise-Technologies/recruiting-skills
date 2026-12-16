@@ -1,6 +1,6 @@
 # SOURCES
 
-This list holds books and major studies only: the ones that shape the skills in this repo. This is a reading list, not per-skill attribution. When a skill draws on a new book or major study, add it here.
+Books and major studies that shape the skills in this repo, and nothing else. This is a reading list, not per-skill attribution. When a skill draws on a new one, add it here.
 
 | Source | Concepts used |
 |---|---|
