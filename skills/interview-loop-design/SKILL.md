@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A role has a requirements profile and a screen, and the hiring team needs the interviews after the screen planned so each must-have is assessed by the right person, the same way for every candidate.
 
-**When not to use:** The recruiter screen (interview-screen-guide); designing a take-home or exercise (interview-work-sample-design); a brief on one candidate (candidate-interview-brief); reading an interview afterward (interview-transcript-review, interview-feedback); the bar (role-requirements); the verdict (candidate-assessment).
+**When not to use:** The recruiter screen (interview-screen-guide); designing a take-home or exercise (interview-work-sample-design); a brief on one candidate (candidate-interview-brief); reading an interview afterward (interview-transcript-review, interview-feedback); the bar (role-requirements); the verdict (candidate-assessment); the team's debrief after the loop (interview-debrief).
 
 ## Purpose
 

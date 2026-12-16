@@ -13,7 +13,7 @@ description: >-
 
 **When to use:** A recruiter has a screen or interview transcript (or detailed notes) and wants the evidence pulled out and checked before anyone judges the candidate.
 
-**When not to use:** Writing an interview guide (for a recruiter screen, use interview-screen-guide; for the interviews after the screen, use interview-loop-design); the verdict on a candidate (use candidate-assessment, with this debrief as an input); ordering a list (use candidate-ranking).
+**When not to use:** Writing an interview guide (for a recruiter screen, use interview-screen-guide; for the interviews after the screen, use interview-loop-design); the verdict on a candidate (use candidate-assessment, with this debrief as an input); ordering a list (use candidate-ranking); the hiring team's debrief meeting (use interview-debrief).
 
 ## Purpose
 

@@ -13,7 +13,7 @@ description: >-
 
 **When to use:** Someone has notes or a transcript from a screen or interview and wants clear feedback to submit.
 
-**When not to use:** A neutral debrief with no feedback (interview-transcript-review); the verdict across all evidence (candidate-assessment); ordering candidates (candidate-ranking).
+**When not to use:** A neutral debrief with no feedback (interview-transcript-review); the hiring team's debrief meeting, which reads this feedback (interview-debrief); the verdict across all evidence (candidate-assessment); ordering candidates (candidate-ranking).
 
 ## Purpose
 

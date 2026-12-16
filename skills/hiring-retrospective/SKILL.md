@@ -27,7 +27,7 @@ Use whatever exists. Mark what is missing; never fill a gap with a guess present
 
 - **Requirements:** the job description, intake notes, a role-requirements profile, and every later revision with its date.
 - **Outcome anchor:** who was hired or said yes to, and why. For a search with no hire: the strongest finalist and why they left the process. With a single interview result: that interview's decision. If no acceptance is recorded, infer the outcome from context (latest stage, notes, the search closing) and mark it inferred.
-- **Interview results:** scorecards, screen notes, debrief notes, written rejection reasons.
+- **Interview results:** scorecards, screen notes, debrief notes (interview-debrief records, if used), written rejection reasons.
 - **Candidate list:** source, stage reached and exit reason per candidate (team rejected, candidate declined, withdrew, no reply).
 - **Dates:** search opened, requirements agreed or changed, each candidate's entry and stage moves, interviews, feedback recorded, offer, acceptance.
 - Optional: a 90-day signal (did the hire reach the first outcomes?), used only to test whether the requirements predicted the outcome, not to rate the hire.
