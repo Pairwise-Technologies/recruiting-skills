@@ -4,7 +4,7 @@ Books and major studies that shape the skills in this repo, and nothing else. Th
 
 | Source | Concepts used |
 |---|---|
-| *Who: The A Method for Hiring* (2008), Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies), written as the first step, before sourcing; chronological career audit; asking how a former manager would rate the candidate |
+| *Who: The A Method for Hiring* (2008), Geoff Smart and Randy Street | Role scorecard (mission, outcomes, competencies), written as the first step, before sourcing; chronological career audit; asking how a former manager would rate the candidate; reference calls with referees picked from the career history and set up by the candidate (seven for a key hire: three managers, two peers or customers, two reports), asking for strengths, areas for improvement and a rating, and reading between the lines because few referees speak badly |
 | *Hire With Your Head* (third edition, 2007), Lou Adler | Outcomes over responsibilities; define the job, not the person, and turn "having" requirements (years, degrees, skill lists) into what the person must do; most significant accomplishment; peeling back a claim to how and why it was done |
 | *Just Listen*, Mark Goulston | Lowering defenses before asking for facts; finding what a candidate is moving toward, not only away from |
 | Gaucher, Friesen and Kay (2011), *Journal of Personality and Social Psychology*; Castilla and Rho (2023), *Management Science* | Gender-coded wording in job postings: an effect in lab studies, a very small one at scale, so a light wording check, not a lever |
