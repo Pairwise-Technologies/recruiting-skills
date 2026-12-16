@@ -13,7 +13,7 @@ description: >-
 
 **When to use:** A recruiter has something about a candidate and a role, and wants a structured read of fit before spending outreach, screen or interview time.
 
-**When not to use:** Building the role profile (use role-requirements); bulk ranking without per-candidate evidence; writing an interview guide (for the interview loop after the screen, use interview-loop-design).
+**When not to use:** Building the role profile (use role-requirements); bulk ranking without per-candidate evidence; writing an interview guide (for a recruiter screen, use interview-screen-guide; for the interviews after the screen, use interview-loop-design).
 
 ## Purpose
 
