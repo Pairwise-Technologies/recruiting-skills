@@ -62,7 +62,7 @@ Candidate instructions (paste-ready once [brackets] are settled): ...
 
 ## Worked synthetic example
 
-**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional), profile v2. The loop plan puts a mock discovery call in round 2 with a senior AE. The hiring manager's ask: "Have them call three of our real Mountain-region prospects and try to book a meeting."
+**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional), profile v2. The loop plan puts a mock discovery call in round 2 with a senior AE. The hiring manager's ask: "Have them call three of our real West-region prospects and try to book a meeting."
 
 ```
 DRAFT · Work sample: Mid-market AE, Fernvale · profile v2 · spec v1 · live exercise · limit 20 min + 10 min debrief · round 2

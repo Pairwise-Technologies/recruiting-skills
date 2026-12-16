@@ -51,11 +51,11 @@ Use whatever exists. Mark anything missing as open rather than guessing.
 
 ## Worked synthetic example
 
-**Inputs (synthetic):** the Fernvale mid-market Account Executive profile v2 from role-requirements (fictional). The old post asked for "5+ years enterprise sales", named one CRM as required, and promised "a young, high-energy team". The hiring team approved: hybrid, 2 days a week in Denver; US work authorization, no sponsorship. No pay, benefits or application details were supplied.
+**Inputs (synthetic):** the Fernvale mid-market Account Executive profile v2 from role-requirements (fictional). The old post asked for "5+ years enterprise sales", named one CRM as required, and promised "a young, high-energy team". The hiring team approved: hybrid, 2 days a week in San Jose; US work authorization, no sponsorship. No pay, benefits or application details were supplied.
 
 **Title:** Mid-Market Account Executive
 
-**About the role:** Grow Fernvale's mid-market revenue in the Mountain region. In your first year you will close your first deals, build a qualified pipeline and reach full quota.
+**About the role:** Grow Fernvale's mid-market revenue in the West region. In your first year you will close your first deals, build a qualified pipeline and reach full quota.
 
 **What you will do:** run full-cycle sales to finance and HR buyers, from first call to signature; build and forecast your own pipeline; work in a 6-person team with a hands-on manager.
 
@@ -63,7 +63,7 @@ Use whatever exists. Mark anything missing as open rather than guessing.
 
 **Preferred:** payroll or HR tech; mid-market experience; runs own discovery and forecast. Any CRM is fine.
 
-**Work arrangement:** hybrid, in Denver two days a week.
+**Work arrangement:** hybrid, in San Jose two days a week.
 
 **Trace notes:** "5+ years enterprise" dropped: it contradicts the profile, which wants mid-market closers. "2+ years carrying a quota" kept: the profile defends it under comp and level. The named CRM requirement became "any CRM is fine".
 

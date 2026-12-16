@@ -78,9 +78,9 @@ When feedback arrives on a live search, move the bar only as far as the feedback
 
 ## Worked synthetic example
 
-**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional B2B payroll software). Employment model: agency direct-hire through Ridgeway Talent (fictional); the hire joins Fernvale's payroll. Hybrid, 2 days a week in Denver. OTE about $150K, 50/50 base and commission. Team feedback: past hires "knew the vocabulary" but had never closed a deal alone.
+**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional B2B payroll software). Employment model: agency direct-hire through Ridgeway Talent (fictional); the hire joins Fernvale's payroll. Hybrid, 2 days a week in San Jose. OTE about $200K, 50/50 base and commission. Team feedback: past hires "knew the vocabulary" but had never closed a deal alone.
 
-**Mission:** grow mid-market revenue in the Mountain region. **Outcomes:** close the first 4 deals by month 6; build 40 qualified opportunities in year one; reach full quota by month 9.
+**Mission:** grow mid-market revenue in the West region. **Outcomes:** close the first 4 deals by month 6; build 40 qualified opportunities in year one; reach full quota by month 9.
 
 | Axis | Tier | Must-have (signal) | Strong-plus | Not required |
 |---|---|---|---|---|
@@ -91,7 +91,7 @@ When feedback arrives on a live search, move the bar only as far as the feedback
 | Team and environment | Medium | Works well in a 6-person team with a hands-on manager (screen) | Startup pace | |
 | Background | Medium | B2B SaaS with a sales-led motion (resume) | Mid-market segment | Big-brand employers |
 | Education | Low | | | Degree |
-| Eligibility | Gate | Not a current Fernvale employee; not placed by Ridgeway in the last 12 months (client agreement); US work authorization; in Denver 2 days | | |
+| Eligibility | Gate | Not a current Fernvale employee; not placed by Ridgeway in the last 12 months (client agreement); US work authorization; in San Jose 2 days | | |
 
 **Self-check:** quota attainment counts under ownership depth only, not again under skills. "Closed deals alone" cannot be seen on a resume, so it is tagged screen.
 
@@ -104,7 +104,7 @@ When feedback arrives on a live search, move the bar only as far as the feedback
 **Update, 10 November:** the hiring manager wrote "Elena is what we mean: she named deals she closed alone. Dana felt early. We won't require payroll. The hire must visit Boise and Salt Lake clients monthly." No comment on Kofi.
 - Elena restates the Critical ownership must-have: no change. Payroll was already not required: confirmed, no change. Kofi: silence, no signal.
 - "Felt early" is vague. Question to draft: "Was it deal size, years carrying a quota, or how Dana ran the call?"
-- Monthly travel is a role change tied to the regional outcome: an update, not a restart. **v3 change log (draft until confirmed):** added "monthly travel in the Mountain region" (team and environment, must-have, screen); source: hiring manager, 10 November. Every candidate in process now needs the travel question, and the posting needs a travel line.
+- Monthly travel is a role change tied to the regional outcome: an update, not a restart. **v3 change log (draft until confirmed):** added "monthly travel in the West region" (team and environment, must-have, screen); source: hiring manager, 10 November. Every candidate in process now needs the travel question, and the posting needs a travel line.
 
 ## Failure modes / edge cases
 
