@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** role-requirements or candidate-assessment is running on a hardware engineering role, and the agent needs field knowledge to set must-haves or to judge evidence.
 
-**When not to use:** Software-only roles; running an assessment without the core skill.
+**When not to use:** Software-only roles; running an assessment without the core skill; what is unique to one role title (role-guides).
 
 ## Purpose
 
