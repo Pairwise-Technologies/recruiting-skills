@@ -34,9 +34,9 @@ Core skills are role-neutral on purpose, so they miss what a specialist recruite
 
 ## Procedure
 
-1. **Match on the work, not the title.** Compare what the person will do with each file's "What the role really is". A shared title is not a match (an agency "Account Executive" with no quota does not match the sales AE file). Name the variant the file lists (segment, level, motion), or mark it "to confirm". If two files could fit, list both and ask the recruiter.
-2. **No file: say so and fall back.** Write "No role file for <role>; using <core skills> as written." Run the core skills unchanged. Never write a guide from general knowledge, and never stretch a near-neighbor file to cover different work. If the role recurs, suggest a role file (see How to add a role file).
-3. **Run the core skill first.** The role file changes a core output; it never produces one. With no core output yet, run the core skill, or mark the additions "pending <skill>".
+1. **Match on the work, not the title.** Compare what the person will do with each file's "What the role really is". A shared title or an argued overlap ("nursing is selling the care plan") is not a match; an agency "Account Executive" with no quota does not match the sales AE file. Name the variant the file lists (segment, level, motion), or mark it "to confirm". Use the file's examples and timings only for the variant they name; for another variant the core skill sets the numbers. If two files could fit, list both and ask the recruiter.
+2. **No file: say so and fall back.** Write "No role file for <role>; using <core skills> as written." Run the core skills unchanged; a matching domain skill still loads with them. Never write a guide, red flags or probes from general knowledge, and never stretch a file to cover different work. Probes the team wants go into the core skill's output through that skill, as the team's own. If the role recurs, suggest a role file (see How to add a role file).
+3. **Run the core skill first.** The role file changes a core output; it never produces one. With no core output yet, run the core skill, or mark the additions "pending <skill>". A changed core output becomes its next draft version, for everyone still in process.
 4. **Take only what is unique to the role.** Skip any line the core skill already covers (open questions, anchors, independent ratings, the off-limits line) or that does not fit this variant. Route the rest:
    - **What the role really is, adjacent roles:** role-intake (questions that test the title and variant; where candidates come from); role-requirements (domain, background, which adjacent roles transfer, JD disagreements).
    - **Where to source and signals:** role-requirements signal tags; interview-screen-guide probes, follow-ups and good or thin evidence; points to verify with a former manager go in the recruiter notes for whoever checks references.
@@ -44,24 +44,24 @@ Core skills are role-neutral on purpose, so they miss what a specialist recruite
    - **How the loop should differ:** interview-loop-design (which must-haves weigh most, how a round runs, panel prep).
    - **Role-unique questions or exercises:** interview-work-sample-design and the loop kits. The core skill still writes the task on invented material, the limit, the trial run, the instructions and the criteria.
    - **Red flags:** thin evidence in the screen guide and weak anchors in the loop, probed the same way for every candidate.
-5. **Keep the core rules.** A role-file line never adds a must-have or knockout on its own, never overrides a confirmed profile, and never changes questions for one candidate. If a line conflicts with the profile or the hiring manager, put both views in the notes as a question for the team; the profile stands until they decide.
-6. **Probe, don't judge.** A red flag or missing signal is something to ask about, never a reject. A claim with no basis (an award, a headline attainment figure) is "claimed" until the candidate gives the basis or a former manager confirms it; not knowing is "to confirm", not weak.
+5. **Keep the core rules.** A role-file line never adds a must-have or knockout on its own, never overrides a confirmed profile, and never changes questions for one candidate. If a line conflicts with the profile or a hiring-team request, this skill adds nothing: put both views in the notes, and any change goes through role-requirements; the profile stands until whoever owns the bar decides.
+6. **Probe, don't judge.** A red flag or missing signal is something to ask about, never a reject. A claim with no basis (an award, a headline attainment figure) is "claimed" until the candidate gives the basis or a former manager confirms it. Not yet asked is "to confirm"; asked and unable to answer is thin evidence, still not a reject.
 7. **Use the file's verification limits as written.** If someone suggests a document the file rules out (pay records, commission statements, internal exports), decline and use the file's alternative in plain units.
 8. **Domain and role together.** Load the domain skill for field-wide knowledge and the role file for role-unique lines. Where they disagree, note both; neither overrides the profile.
-9. **Off-limits line,** unchanged in every output: ask only about the job; never about protected characteristics (age, family, health, religion, origin and similar) or pay history. Rules vary by location; check local law.
-10. **Self-check and hand off.** Every addition traces to a role-file line and lands in a core output; nothing repeats the core skill; nothing new is a gate without the team; the fallback is stated when there is no file.
+9. **Off-limits line,** in every output, including the no-file line: ask only about the job; never about protected characteristics (age, family, health, religion, origin and similar) or pay history. Rules vary by location; check local law.
+10. **Self-check and hand off.** Every addition traces to a role-file line and lands in a named core output; nothing repeats the core skill; nothing new is a gate without the team; the fallback is stated when there is no file.
 
 ## Output format
 
 ```
-DRAFT · Role guide applied: <role> · role file <slug>, variant <...> | no role file · to <core skill> <output version>
+DRAFT · Role guide applied: <role> · role file <slug>, variant <...> | no role file · to <core outputs, versions | pending <skill>>
 <core output section>: <change> (role file: <section>)
-Not used: <line>: <why> · ...
+Not used: <lines a reader might expect to apply>: <why> · ...
 Recruiter notes: <conflicts, questions for the team, items to confirm>
 Off-limits: <step 9 line>
 ```
 
-With no file: `No role file for <role>; using <core skills> as written. Suggest a role file if the role recurs.`
+With no file: `No role file for <role>; using <core skills> as written. Suggest a role file if the role recurs.` Then the off-limits line.
 
 ## How to add a role file
 
@@ -75,15 +75,15 @@ With no file: `No role file for <role>; using <core skills> as written. Suggest 
 **Search (synthetic):** Mid-market Account Executive at Fernvale (fictional B2B payroll software), run by Ridgeway Talent (fictional), profile v2, loop v1 and work-sample spec v1 (a mock discovery call with an invented CFO). Role file `sales-account-executive.md`, variant mid-market.
 
 ```
-DRAFT · Role guide applied: Mid-market AE, Fernvale · role file sales-account-executive, variant mid-market · to loop v1, spec v1
+DRAFT · Role guide applied: Mid-market AE, Fernvale · role file sales-account-executive, variant mid-market · to profile v2, screen guide, loop v1, spec v1
 Profile v2: no change. "Payroll specifically" stays not required and "sold to finance or HR buyers" stays High
   (role file: Where to source, match the sale, not the product category)
 Screen topic 1, follow-up: "How was that deal sourced: inbound, a lead from someone else, or your own outreach?";
   thin: attainment without quota, closed amount, measurement basis or rank (role file: Red flags)
 Loop v2 draft, round 2 (60 min): open 5 · discovery and short demo 15 · candidate self-assessment and two coaching
-  adjustments 5 · rerun of the last 5 minutes 5 · debrief 5 · forecast 12 · slot 5 · their questions 8
+  adjustments 5 · rerun of the last 5 minutes 5 · debrief 5 · forecast, slot and questions as in v1
   (role file: How the loop should differ)
-  Then a 15-minute written recap from fixed call notes; candidate total 150 to 165 min (role file: exercises)
+  Then a 15-minute written recap from fixed call notes; candidate total 150 to 165 min (role file: Role-unique exercises)
 Spec v2 draft: the rerun also shows "works well with a hands-on manager" (Medium); the recap shows deal control
   under "runs own discovery and forecast". Trial pending: rerun with an AE who did not write it.
   Weak: agrees with the coaching, then repeats the same pitch | Strong: changes the named behavior on the rerun
