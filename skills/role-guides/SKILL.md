@@ -44,9 +44,9 @@ Core skills are role-neutral on purpose, so they miss what a specialist recruite
    - **How the loop should differ:** interview-loop-design (which must-haves weigh most, how a round runs, panel prep).
    - **Role-unique questions or exercises:** interview-work-sample-design and the loop kits. The core skill still writes the task on invented material, the limit, the trial run, the instructions and the criteria.
    - **Red flags:** thin evidence in the screen guide and weak anchors in the loop, probed the same way for every candidate.
-5. **Keep the core rules.** A role-file line never adds a must-have or knockout on its own, never overrides a confirmed profile, and never changes questions for one candidate. If a line conflicts with the profile or a hiring-team request, this skill adds nothing: put both views in the notes, and any change goes through role-requirements; the profile stands until whoever owns the bar decides.
+5. **Keep the core rules.** A role-file line never adds a must-have or knockout on its own, never overrides a confirmed profile, and never changes questions for one candidate. If a line conflicts with the profile or a hiring-team request, this skill adds nothing for that line: put both views in the notes, and any change goes through role-requirements; the profile stands until whoever owns the bar decides.
 6. **Probe, don't judge.** A red flag or missing signal is something to ask about, never a reject. A claim with no basis (an award, a headline attainment figure) is "claimed" until the candidate gives the basis or a former manager confirms it. Not yet asked is "to confirm"; asked and unable to answer is thin evidence, still not a reject.
-7. **Use the file's verification limits as written.** If someone suggests a document the file rules out (pay records, commission statements, internal exports), decline and use the file's alternative in plain units.
+7. **Use the file's verification limits as written.** If someone suggests a document the file rules out (pay records, commission statements, internal exports), decline and use the file's alternative in plain units. Quota, closed amount, basis and rank are performance measures; commission amounts and rates are pay history.
 8. **Domain and role together.** Load the domain skill for field-wide knowledge and the role file for role-unique lines. Where they disagree, note both; neither overrides the profile.
 9. **Off-limits line,** in every output, including the no-file line: ask only about the job; never about protected characteristics (age, family, health, religion, origin and similar) or pay history. Rules vary by location; check local law.
 10. **Self-check and hand off.** Every addition traces to a role-file line and lands in a named core output; nothing repeats the core skill; nothing new is a gate without the team; the fallback is stated when there is no file.
@@ -61,7 +61,7 @@ Recruiter notes: <conflicts, questions for the team, items to confirm>
 Off-limits: <step 9 line>
 ```
 
-With no file: `No role file for <role>; using <core skills> as written. Suggest a role file if the role recurs.` Then the off-limits line.
+With no file: `No role file for <role>; using <core skills> as written. Suggest a role file if the role recurs.` Then any recruiter notes and the off-limits line.
 
 ## How to add a role file
 
