@@ -22,7 +22,7 @@ Apply the role's profile to one candidate so the read is consistent, cites evide
 ## Inputs
 
 - **Role profile** from role-requirements. If none exists, build a quick one with that skill first and mark it draft.
-- **Candidate evidence, any subset:** resume, LinkedIn profile, list of roles and companies, screen notes or transcript, work samples and their review notes (interview-work-sample-design), a recruiter's paragraph. Nothing is required except some text about the person.
+- **Candidate evidence, any subset:** resume, LinkedIn profile, list of roles and companies, screen notes or transcript, work samples and their review notes (interview-work-sample-design), reference notes (candidate-reference-check; a referee's account is claimed, not verified), a recruiter's paragraph. Nothing is required except some text about the person.
 - For a screen or interview transcript, run interview-transcript-review first (coverage, evidence with its basis, interview checks), then use its debrief as evidence here. A quote it marks disputed is not evidence.
 - Optional operator context: comp expectations, relocation stance, referral, prior conversations.
 - Optional: a matching `domain-<field>-*` skill for field-specific inflation signals and ownership cues.
@@ -62,7 +62,7 @@ Verified means shown in a work product, a screen, or consistent detail across in
 6. **Ownership and trajectory.** Did they own the work or support it? Program, field, coordinator or "supported" titles default to Unverified. Read direction of travel, not only level: is their career moving toward this role's work or away from it, and why are they leaving now?
 7. **Level, comp and environment fit.** Step up, sideways or step down? Flag relocation, and bonus or equity a new plan will not replace. Read team and environment fit only from real evidence.
 8. **Judge transferability** for each Gap: learnable because of adjacent evidence (name it), or not in the time the role allows.
-9. **Verdict.** Before a screen: **interview**, **screen first** (promising, key items unverified), **pass** (misses a true must-have), **do-not-contact** (eligibility). After a screen: **advance**, **hold as fallback**, **pass**, or **reference check first** when sources still disagree. A Major risk on a Critical or High axis caps the verdict at screen first or hold. Set confidence from evidence depth: one source is low.
+9. **Verdict.** Before a screen: **interview**, **screen first** (promising, key items unverified), **pass** (misses a true must-have), **do-not-contact** (eligibility). After a screen: **advance**, **hold as fallback**, **pass**, or **reference check first** when sources still disagree (candidate-reference-check). A Major risk on a Critical or High axis caps the verdict at screen first or hold. Set confidence from evidence depth: one source is low.
 10. Write what would change the read, and up to 3 open items.
 11. Optional short summary, single candidate only: 3-5 lines of highlights, lowlights and the verdict. When the verdict is interview or screen first, hand off to candidate-outreach.
 
