@@ -1,6 +1,6 @@
 # SOURCES
 
-Books and concepts that shape the skills in this repo. This is a reading list, not per-skill attribution. When a skill draws on a new source, add it here.
+Books and major studies that shape the skills in this repo, and nothing else. This is a reading list, not per-skill attribution. When a skill draws on a new one, add it here.
 
 | Source | Concepts used |
 |---|---|
@@ -13,6 +13,5 @@ Books and concepts that shape the skills in this repo. This is a reading list, n
 | *Noise*, Daniel Kahneman, Olivier Sibony and Cass Sunstein | Independent judgments before group discussion; one strong impression coloring every axis; structure in hiring (chapter 24): separate assessments, rated independently, with the overall judgment delayed, and little gain from interviews past about the fourth; group outcomes swing on who speaks first (chapter 8); in the decision meeting, take each assessment as its own item, show all ratings at once and spend longer where views split (chapter 25) |
 | Koenecke et al. (2020), "Racial disparities in automated speech recognition", *PNAS* | Speech-to-text errors differ by speaker, so check transcript quotes before acting on them |
 | Campion, Palmer and Campion (1997), "A Review of Structure in the Selection Interview", *Personnel Psychology* | The components of interview structure: questions from job analysis, the same questions for every candidate, limited and planned prompting, anchored rating scales, notes, several interviewers, no discussion between interviews, interviewer training |
-| US Office of Personnel Management (2008), *Structured Interviews: A Practical Guide* | The same questions in the same order, a common rating scale and the same time for every candidate; probes planned before the interview and kept similar across candidates; interviewer training and detailed notes; the same interviewers across candidates where feasible; each panel member rates independently before any discussion, then the panel explores the reasons for differences, and any rating changed in that discussion is recorded |
 | Roth, Bobko and McFarland (2005), "A Meta-Analysis of Work Sample Test Validity: Updating and Integrating Some Classic Literature", *Personnel Psychology* | Work samples predict performance less well than the classic estimate suggested, so a sample is one input among several; they suit skills a hire needs on entry |
 | *Wiser: Getting Beyond Groupthink to Make Groups Smarter* (2015), Cass Sunstein and Reid Hastie | Groups can amplify their members' errors instead of correcting them; leaders draw out what others know by speaking last |

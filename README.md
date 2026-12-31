@@ -75,7 +75,7 @@ role-requirements
 
 - [`docs/QUALITY_BAR.md`](docs/QUALITY_BAR.md): what a skill must contain before it lands here
 - [`docs/SKILL_NAMING.md`](docs/SKILL_NAMING.md): how skills are named
-- [`docs/SOURCES.md`](docs/SOURCES.md): books and concepts the skills draw on
+- [`docs/SOURCES.md`](docs/SOURCES.md): books and major studies the skills draw on
 
 ## Adding a skill
 
