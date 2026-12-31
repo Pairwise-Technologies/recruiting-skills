@@ -113,4 +113,4 @@ Kit: Hiring manager · 45 min: open 5 · closed deals 15 · team and manager 12 
 
 ## Provenance
 
-Built on the structured-interview research in `docs/SOURCES.md` (job-related questions, anchored ratings, the same questions for every candidate, independent ratings before discussion, diminishing returns past about four interviews); dry-run by fresh agents on synthetic cases; not yet run by an operator on a live loop; QUALITY_BAR; not a bulk AI pack.
+Built on the structured-interview research in `docs/SOURCES.md` (job-related questions, anchored ratings, the same questions for every candidate, independent ratings before discussion, diminishing returns past about four interviews); tested on synthetic cases; not yet run by an operator on a live loop; QUALITY_BAR; not a bulk AI pack.

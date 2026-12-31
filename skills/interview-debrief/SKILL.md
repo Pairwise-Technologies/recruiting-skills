@@ -119,4 +119,4 @@ Notes for the recruiter (not in the record): profile question: monthly client tr
 
 ## Provenance
 
-Built on the structured-interview and group-judgment research in `docs/SOURCES.md` (independent ratings before discussion, each assessment taken as its own item, all ratings shown at once, the decision maker speaking last, rating changes recorded); dry-run by fresh agents on synthetic cases; not yet run by an operator on a live debrief; QUALITY_BAR; not a bulk AI pack.
+Built on the structured-interview and group-judgment research in `docs/SOURCES.md` (independent ratings before discussion, each assessment taken as its own item, all ratings shown at once, the decision maker speaking last, rating changes recorded); tested on synthetic cases; not yet run by an operator on a live debrief; QUALITY_BAR; not a bulk AI pack.
