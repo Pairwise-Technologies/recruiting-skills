@@ -108,4 +108,4 @@ Candidate instructions: In your round 2 interview you'll run a 20-minute first c
 
 ## Provenance
 
-Built on the work-sample research in `docs/SOURCES.md` (work samples suit skills needed on entry, and predict less than the classic estimate) and the independent-rating rules the interview skills use; dry-run by fresh agents on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.
+Built on the work-sample research in `docs/SOURCES.md` (work samples suit skills needed on entry, and predict less than the classic estimate) and the independent-rating rules the interview skills use; tested on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.

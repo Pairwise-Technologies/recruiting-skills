@@ -110,4 +110,4 @@ Next: role-requirements turns these notes into the bar.
 
 ## Provenance
 
-Built on the scorecard and performance-profile ideas in *Who* and *Hire With Your Head* (`docs/SOURCES.md`): define the work and its outcomes before the person, and turn "has" requirements into what the person will do; dry-run by fresh agents on synthetic cases; not yet run by an operator on a live intake; QUALITY_BAR; not a bulk AI pack.
+Built on the scorecard and performance-profile ideas in *Who* and *Hire With Your Head* (`docs/SOURCES.md`): define the work and its outcomes before the person, and turn "has" requirements into what the person will do; tested on synthetic cases; not yet run by an operator on a live intake; QUALITY_BAR; not a bulk AI pack.

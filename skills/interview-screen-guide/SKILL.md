@@ -122,4 +122,4 @@ Off-limits: ask only about the job; nothing on age, family, health, religion, or
 
 ## Provenance
 
-Built on the structured-interview research in `docs/SOURCES.md` (planned neutral follow-ups, past-behavior questions, evidence judged per must-have) and the role-requirements profile format; dry-run by fresh agents on synthetic cases; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
+Built on the structured-interview research in `docs/SOURCES.md` (planned neutral follow-ups, past-behavior questions, evidence judged per must-have) and the role-requirements profile format; tested on synthetic cases; not yet run by an operator on a live screen; QUALITY_BAR; not a bulk AI pack.
