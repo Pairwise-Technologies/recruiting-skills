@@ -41,7 +41,7 @@ Use whatever exists. A 10-minute call still gets notes, with more open items.
    5. **Loop and decision makers.** Who interviews, who decides, who can veto, who only wants to be consulted? How fast can each give feedback? Any fixed step, such as a work sample? Record names and constraints; interview-loop-design plans the loop. *Why:* a veto found after the final round costs the offer. *Vague* ("the team will meet them"): "Name them. If two disagree, who decides?"
    6. **Start date and lead time.** The target start and why that date matters; what must be ready before day one and how long it takes. Assume a notice period typical for the market ("if notice is 4 weeks"; contractors often have less) and work back to the date an offer must land. *Why:* "ASAP" cannot be planned; a dated offer deadline can. *Vague* ("yesterday"): "What happens if they start a month later? Which date would really hurt?"
    7. **Engagement and conditions.** Full-time, part-time or contract (length, extension); on-site, hybrid (which days) or remote (within what area); hours, on-call and travel. Is a pay range approved, what is its structure (salary, OTE, bonus, equity or rate) and who owns it? For an agency contract, record who sets the pay rate and the bill rate. Record a figure the manager gives as said, marked "to confirm"; otherwise mark it open with its owner. Never ask about any candidate's current or past pay.
-   8. **Where candidates come from.** Which teams, company types or communities do this work today? What worked or failed before? Any no-contact rules? If the plan rests on team referrals alone, propose one other channel, tagged "(recruiter proposed)", since referrals tend to mirror the current team. *Vague* ("the usual places"): "Where did the last posting's applicants fall short?"
+   8. **Where candidates come from.** Which teams, company types or communities do this work today? What worked or failed before? Any no-contact rules? If the plan rests on team referrals alone, propose one other channel, tagged "(recruiter proposed)", since referrals tend to mirror the current team. *Vague* ("the usual places"): "Where did the last posting's applicants fall short?" candidate-sourcing builds the search plan from these answers.
    9. **Reporting back.** What the recruiter shares and when: a standing check-in, the first update date, and how fast the manager returns feedback on profiles.
 3. **Mark open items; never guess.** Write "open" in any field the manager could not answer and list it with an owner and a proposed date. Do not fill it from the old posting or general knowledge.
 4. **Keep requests about protected characteristics out.** If the manager voices one (age, family, health, religion, origin and similar), say plainly it can't be a factor, ask what the work needs instead ("What pace does the work need?"), and record only that need, put through group 4's test. If they insist, raise it through your own process; the intake notes still leave it out. Hiring rules vary by location; check local law.
@@ -70,24 +70,24 @@ Next: role-requirements turns these notes into the bar.
 **Meeting (synthetic):** a 45-minute intake on 14 October between a Ridgeway Talent recruiter and Fernvale's sales hiring manager (both fictional), for a mid-market Account Executive. Agency direct-hire: the hire joins Fernvale's payroll. The old posting asks for "5+ years enterprise sales, payroll software, Salesforce required". The manager says: "Someone like our best rep. Young and hungry, like the rest of the team." The recruiter says age can't be a factor and asks what pace the work needs: booking their own first meetings every week. The notes record that need only.
 
 ```
-INTAKE NOTES · Mid-market Account Executive · Fernvale sales, Mountain region · 14 Oct · with the hiring manager · recruiter, Ridgeway · agency direct-hire
+INTAKE NOTES · Mid-market Account Executive · Fernvale sales, West region · 14 Oct · with the hiring manager · recruiter, Ridgeway · agency direct-hire
 Why now: new mid-market segment; its leads now go to enterprise reps and stall.
 Success: ~90 days: territory plan agreed, first deals in late stage | one year: first 4 deals by month 6, 40 qualified opportunities, full quota by month 9
-Owns: mid-market accounts in Colorado, Idaho and Utah · Reports to: the hiring manager · Team: 6 AEs · Works most with: SDRs, a sales engineer
+Owns: mid-market accounts in Northern California, Oregon and Washington · Reports to: the hiring manager · Team: 6 AEs · Works most with: SDRs, a sales engineer
 Manager's list:
   5+ years enterprise sales (posting) · closes mid-market deals as the named seller · yes, if they have closed alone
   payroll software (posting) · sells to finance or HR buyers · yes
   Salesforce required (posting) · keeps pipeline and forecast in a CRM · yes, any CRM
   like the former top AE · named the deals she closed alone; ran her own forecast · n/a (the work, not the person)
   books own first meetings every week · prospecting without waiting for SDR leads · unsure
-Deal-breakers: US work authorization (law), sponsorship no · Denver office 2 days a week (the work) · not a Fernvale employee; not placed by Ridgeway in 12 months (client agreement)
+Deal-breakers: US work authorization (law), sponsorship no · San Jose office 2 days a week (the work) · not a Fernvale employee; not placed by Ridgeway in 12 months (client agreement)
 Loop: interviewers the hiring manager, a senior AE, the regional sales director · decides the hiring manager · can veto the sales director · consulted none · feedback within 2 working days · fixed steps: a mock discovery call
 Timing: target start 5 Jan because Q1 territories are set then · lead time: laptop and CRM access 1 week · offer must land by 1 Dec (if notice is 4 weeks)
-Engagement: full-time, Fernvale payroll · hybrid, Denver 2 days · standard hours, no on-call, travel open · pay: about $150K OTE, 50/50 base and commission, as said, to confirm · owner the hiring manager
+Engagement: full-time, Fernvale payroll · hybrid, San Jose 2 days · standard hours, no on-call, travel open · pay: about $200K OTE, 50/50 base and commission, as said, to confirm · owner the hiring manager
 Sourcing: try AEs selling HR, payroll or finance software to mid-market · worked before: team referrals, plus one open posting (recruiter proposed) · didn't work: last posting drew enterprise team sellers · no-contact rules: as in Deal-breakers
 Report back: profiles, themes and open items at a Tuesday check-in, first update 21 Oct; feedback on profiles within 2 working days
 Open items: Is relocation support offered? · owner the hiring manager · by 21 Oct
-  Will the role visit clients outside Denver, and how often? · owner the hiring manager · by 21 Oct
+  Will the role visit clients outside the Bay Area, and how often? · owner the hiring manager · by 21 Oct
 Next: role-requirements turns these notes into the bar.
 ```
 

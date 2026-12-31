@@ -38,9 +38,9 @@ Core skills are role-neutral on purpose, so they miss what a specialist recruite
 2. **No file: say so and fall back.** Write "No role file for <role>; using <core skills> as written." Run the core skills unchanged; a matching domain skill still loads with them. Never write a guide, red flags or probes from general knowledge, and never stretch a file to cover different work. Probes the team wants go into the core skill's output through that skill, as the team's own. If the role recurs, suggest a role file (see How to add a role file).
 3. **Run the core skill first.** The role file changes a core output; it never produces one. With no core output yet, run the core skill, or mark the additions "pending <skill>". A changed core output becomes its next draft version, for everyone still in process.
 4. **Take only what is unique to the role.** Skip any line the core skill already covers (open questions, anchors, independent ratings, the off-limits line) or that does not fit this variant. Route the rest:
-   - **What the role really is, adjacent roles:** role-intake (questions that test the title and variant; where candidates come from); role-requirements (domain, background, which adjacent roles transfer, JD disagreements).
-   - **Where to source and signals:** role-requirements signal tags; interview-screen-guide probes, follow-ups and good or thin evidence; points to verify with a former manager go in the recruiter notes for whoever checks references.
-   - **What's commonly mistaken:** test the intake proxies and the profile against it; a match becomes a JD disagreement or an open question, never a silent edit.
+   - **What the role really is, adjacent roles:** role-intake (questions that test the title and variant; where candidates come from); role-requirements (domain, background, which adjacent roles transfer, disagreements with the job description); candidate-sourcing (titles to include and exclude).
+   - **Where to source and signals:** candidate-sourcing channels and terms; role-requirements signal tags; interview-screen-guide probes, follow-ups and good or thin evidence; points to verify with a former manager go to candidate-reference-check.
+   - **What's commonly mistaken:** test the intake proxies and the profile against it; a match becomes a disagreement with the job description or an open question, never a silent edit.
    - **How the loop should differ:** interview-loop-design (which must-haves weigh most, how a round runs, panel prep).
    - **Role-unique questions or exercises:** interview-work-sample-design and the loop kits. The core skill still writes the task on invented material, the limit, the trial run, the instructions and the criteria.
    - **Red flags:** thin evidence in the screen guide and weak anchors in the loop, probed the same way for every candidate.
@@ -89,8 +89,8 @@ Spec v2 draft: the rerun also shows "works well with a hands-on manager" (Medium
   Weak: agrees with the coaching, then repeats the same pitch | Strong: changes the named behavior on the rerun
 Rounds 1 and 3: weight discovery depth and multi-stakeholder navigation above objection handling
   (role file: How the loop should differ)
-Not used: single first rep (Fernvale has a team) · PLG motion (sales-led) · former recruiters (Fernvale sells
-  to finance and HR, not recruiters) · inherited books (a new segment) · agency title confusion (sourcing only)
+Not used: single first rep (Fernvale has a team) · product-led motion (Fernvale is sales-led) · inherited books (a new segment)
+  · agency title confusion (sourcing only)
 Recruiter notes: President's Club on a resume counts as claimed until the quota basis and rank are confirmed with
   the manager who set the quota. If anyone asks for commission statements or CRM leaderboards, decline; ask
   quota, closed amount, basis and rank instead.
@@ -119,4 +119,4 @@ Off-limits: ask only about the job; nothing on age, family, health, religion, or
 
 ## Provenance
 
-Built on the books and studies in `docs/SOURCES.md`; role files researched over several passes and reviewed before release; dry-run by fresh agents on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.
+Built on the books and studies in `docs/SOURCES.md`; role files researched over several passes and reviewed before release; tested on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.

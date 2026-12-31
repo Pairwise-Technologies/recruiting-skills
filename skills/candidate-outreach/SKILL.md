@@ -81,14 +81,14 @@ Produce one initial message and one follow-up for a specific candidate and role,
 
 ## Worked synthetic example
 
-**Brief (synthetic):** Dana Whitfield, Account Executive at Copperline Payroll (fictional), read as screen first by candidate-assessment. Role: mid-market AE at Fernvale (fictional), agency direct-hire through Ridgeway Talent (fictional), hybrid in Denver. Archetype: growing mid-career. Channel: email.
+**Brief (synthetic):** Dana Whitfield, Account Executive at Copperline Payroll (fictional), read as screen first by candidate-assessment. Role: mid-market AE at Fernvale (fictional), agency direct-hire through Ridgeway Talent (fictional), hybrid in San Jose. Archetype: growing mid-career. Channel: email.
 
 **Verdict:** clear to contact.
 
 **Initial:**
-Subject: Mid-market Account Executive at Fernvale (Denver)
+Subject: Mid-market Account Executive at Fernvale (San Jose)
 
-Hi Dana, I'm a recruiter at Ridgeway Talent, helping Fernvale hire a mid-market Account Executive. This is a full-time role on Fernvale's own payroll, not a contract. Your work selling payroll software to finance and HR leads at Copperline is close to what this seat needs, with bigger deals and longer cycles: the AE owns each deal from first call to signature. The team is small, and the role is hybrid, two days a week in Denver. If a move into larger deals is on your list this year, would you be open to a 20-minute call?
+Hi Dana, I'm a recruiter at Ridgeway Talent, helping Fernvale hire a mid-market Account Executive. This is a full-time role on Fernvale's own payroll, not a contract. Your work selling payroll software to finance and HR leads at Copperline is close to what this seat needs, with bigger deals and longer cycles: the AE owns each deal from first call to signature. The team is small, and the role is hybrid, two days a week in San Jose. If a move into larger deals is on your list this year, would you be open to a 20-minute call?
 
 **Follow-up:**
 Hi Dana, one detail I left out: Fernvale plans a second mid-market team next year, and the first AEs will help shape its territories (verify before send). If the timing is wrong, a quick "not now" is completely fine.

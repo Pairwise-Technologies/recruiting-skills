@@ -1,6 +1,6 @@
 # Role guide: <Role name>
 
-Assistive only; never contact candidates, set comp or pass marks, use protected-characteristic signals, or give legal advice (check local law before asking about past pay). Boundary: `role-guides` covers what is unique to one role; shared field knowledge lives in the matching domain skill.
+Assistive only; never contact candidates, set comp or pass marks, use protected-characteristic signals, ask about past pay, or give legal advice. Boundary: `role-guides` covers what is unique to one role; shared field knowledge lives in the matching domain skill.
 
 <!-- Authoring rules (remove in filled role files): keep under ~80 lines; short, terse style; use the Fernvale story (fictional B2B payroll software) for any example; cut any line that would still be true for most other roles; never cite forums or uncorroborated blog posts; add books and peer-reviewed studies to docs/SOURCES.md. -->
 

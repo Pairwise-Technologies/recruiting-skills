@@ -81,10 +81,10 @@ Reader has: resume dated 1 Nov; no notes
 5. Evidence: discovery with finance buyers: first-call process (verified).
    Closed deals as the named seller: "142% of quota", no baseline (claimed).
    Mid-market cycle length: (not asked).
-6. Already covered: first-call process, reasons for leaving, Denver hybrid days.
+6. Already covered: first-call process, reasons for leaving, San Jose hybrid days.
 7. Pressure-test: two deals closed alone, start to signature; running a
    90-day mid-market cycle; when their title changed.
-8. Logistics: hybrid 2 days in Denver, start in about 4 weeks.
+8. Logistics: hybrid 2 days in San Jose, start in about 4 weeks.
 ```
 
 **Sender notes:** Resume says Account Executive; LinkedIn says Senior AE, Mid-Market since 2024; not settled in the screen, so left to the pressure-test. Left out: their comp ask, the recruiter's "seems sharp" note and a competing offer they mentioned. If the offer deadline is tight, tell the hiring manager yourself, with the candidate's agreement.
