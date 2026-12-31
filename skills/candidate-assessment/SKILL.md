@@ -70,7 +70,7 @@ Verified means shown in a work product, a screen, or consistent detail across in
 
 **Candidate (synthetic):** Dana Whitfield, Account Executive at Copperline Payroll (fictional). **Role:** the Fernvale mid-market AE profile from role-requirements. **Sources:** resume, LinkedIn.
 
-Eligibility: not a Fernvale employee, never placed by Ridgeway, Denver-based. Clear.
+Eligibility: not a Fernvale employee, never placed by Ridgeway, San Jose-based. Clear.
 
 | Axis (tier) | Evidence (basis, source) | Read |
 |---|---|---|

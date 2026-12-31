@@ -70,24 +70,24 @@ Next: role-requirements turns these notes into the bar.
 **Meeting (synthetic):** a 45-minute intake on 14 October between a Ridgeway Talent recruiter and Fernvale's sales hiring manager (both fictional), for a mid-market Account Executive. Agency direct-hire: the hire joins Fernvale's payroll. The old posting asks for "5+ years enterprise sales, payroll software, Salesforce required". The manager says: "Someone like our best rep. Young and hungry, like the rest of the team." The recruiter says age can't be a factor and asks what pace the work needs: booking their own first meetings every week. The notes record that need only.
 
 ```
-INTAKE NOTES · Mid-market Account Executive · Fernvale sales, Mountain region · 14 Oct · with the hiring manager · recruiter, Ridgeway · agency direct-hire
+INTAKE NOTES · Mid-market Account Executive · Fernvale sales, West region · 14 Oct · with the hiring manager · recruiter, Ridgeway · agency direct-hire
 Why now: new mid-market segment; its leads now go to enterprise reps and stall.
 Success: ~90 days: territory plan agreed, first deals in late stage | one year: first 4 deals by month 6, 40 qualified opportunities, full quota by month 9
-Owns: mid-market accounts in Colorado, Idaho and Utah · Reports to: the hiring manager · Team: 6 AEs · Works most with: SDRs, a sales engineer
+Owns: mid-market accounts in Northern California, Oregon and Washington · Reports to: the hiring manager · Team: 6 AEs · Works most with: SDRs, a sales engineer
 Manager's list:
   5+ years enterprise sales (posting) · closes mid-market deals as the named seller · yes, if they have closed alone
   payroll software (posting) · sells to finance or HR buyers · yes
   Salesforce required (posting) · keeps pipeline and forecast in a CRM · yes, any CRM
   like the former top AE · named the deals she closed alone; ran her own forecast · n/a (the work, not the person)
   books own first meetings every week · prospecting without waiting for SDR leads · unsure
-Deal-breakers: US work authorization (law), sponsorship no · Denver office 2 days a week (the work) · not a Fernvale employee; not placed by Ridgeway in 12 months (client agreement)
+Deal-breakers: US work authorization (law), sponsorship no · San Jose office 2 days a week (the work) · not a Fernvale employee; not placed by Ridgeway in 12 months (client agreement)
 Loop: interviewers the hiring manager, a senior AE, the regional sales director · decides the hiring manager · can veto the sales director · consulted none · feedback within 2 working days · fixed steps: a mock discovery call
 Timing: target start 5 Jan because Q1 territories are set then · lead time: laptop and CRM access 1 week · offer must land by 1 Dec (if notice is 4 weeks)
-Engagement: full-time, Fernvale payroll · hybrid, Denver 2 days · standard hours, no on-call, travel open · pay: about $150K OTE, 50/50 base and commission, as said, to confirm · owner the hiring manager
+Engagement: full-time, Fernvale payroll · hybrid, San Jose 2 days · standard hours, no on-call, travel open · pay: about $200K OTE, 50/50 base and commission, as said, to confirm · owner the hiring manager
 Sourcing: try AEs selling HR, payroll or finance software to mid-market · worked before: team referrals, plus one open posting (recruiter proposed) · didn't work: last posting drew enterprise team sellers · no-contact rules: as in Deal-breakers
 Report back: profiles, themes and open items at a Tuesday check-in, first update 21 Oct; feedback on profiles within 2 working days
 Open items: Is relocation support offered? · owner the hiring manager · by 21 Oct
-  Will the role visit clients outside Denver, and how often? · owner the hiring manager · by 21 Oct
+  Will the role visit clients outside the Bay Area, and how often? · owner the hiring manager · by 21 Oct
 Next: role-requirements turns these notes into the bar.
 ```
 

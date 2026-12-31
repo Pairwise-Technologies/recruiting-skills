@@ -72,14 +72,14 @@ Off-limits: <step 8 line>
 
 ## Worked synthetic example
 
-**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional), profile v2 from role-requirements, search run by Ridgeway Talent (fictional). Screen-tagged: closed full-cycle deals as the named seller (Critical); runs own discovery and forecast (Medium); works well in a 6-person team with a hands-on manager (Medium). Resume-tagged: sold to finance or HR buyers, 2+ years carrying quota, B2B SaaS. Terms: on Fernvale's payroll, hybrid 2 days in Denver, start within about 6 weeks, OTE band approved to share (50/50 base and commission), no sponsorship. Next: hiring-manager interview, then a panel.
+**Role (synthetic):** Mid-market Account Executive at Fernvale (fictional), profile v2 from role-requirements, search run by Ridgeway Talent (fictional). Screen-tagged: closed full-cycle deals as the named seller (Critical); runs own discovery and forecast (Medium); works well in a 6-person team with a hands-on manager (Medium). Resume-tagged: sold to finance or HR buyers, 2+ years carrying quota, B2B SaaS. Terms: on Fernvale's payroll, hybrid 2 days in San Jose, start within about 6 weeks, OTE band approved to share (50/50 base and commission), no sponsorship. Next: hiring-manager interview, then a panel.
 
 ```
 DRAFT · Screen guide: Mid-market AE, Fernvale · profile v2 · 30 min, phone · all candidates
 Open (1 min): name, Ridgeway is running Fernvale's search, plan: terms, then your work, then your questions.
 Logistics (6 min):
   Start: When could you start? Any notice period? | role: within about 6 weeks
-  Location: Hybrid, 2 days a week in Denver. How does that work for you? | role: confirmed
+  Location: Hybrid, 2 days a week in San Jose. How does that work for you? | role: confirmed
   Engagement: Full-time on Fernvale's own payroll. Does that suit you? | role: confirmed
   Pay: What on-target earnings are you looking for? Then share the band and the 50/50 split. | role: shareable
   Work authorization: the two questions, <country> = the US | role: no sponsorship
@@ -98,7 +98,7 @@ Topics (16 min):
      Good: a specific deal, the manager's part, what they took from it. | Thin: general statements about teamwork.
   If time: sourced own pipeline (strong-plus, not a gate).
 Motivation (3 min): What draws you to this role? What should your next role give you? Any timing we should know about?
-Close (4 min): confirm start, Denver days, Fernvale payroll, their OTE expectation; next is the hiring-manager interview; their questions.
+Close (4 min): confirm start, San Jose days, Fernvale payroll, their OTE expectation; next is the hiring-manager interview; their questions.
 Off-limits: ask only about the job; nothing on age, family, health, religion, origin and similar, or pay history. Rules vary by location; check local law.
 ```
 
