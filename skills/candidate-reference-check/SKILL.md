@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A finalist for one role has agreed to reference checks, usually after the interview loop or debrief or at the offer stage, and the recruiter or hiring manager wants calls that test the open questions instead of collecting praise.
 
-**When not to use:** One reader's verdict across all evidence (candidate-assessment; these notes are evidence it can read); the hiring team's decision (interview-debrief); the recruiter screen (interview-screen-guide); planning the interviews (interview-loop-design); one interviewer's feedback (interview-feedback); reading a transcript (interview-transcript-review); background, criminal, credit or education verification, a separate and regulated process; offer terms or pay.
+**When not to use:** One reader's verdict across all evidence (candidate-assessment; these notes are evidence it can read); the hiring team's decision (interview-debrief); the recruiter screen (interview-screen-guide); planning the interviews (interview-loop-design); one interviewer's feedback (interview-feedback); reading a transcript (interview-transcript-review); background, criminal, credit or education verification, a separate and regulated process; offer terms or pay (candidate-offer).
 
 ## Purpose
 

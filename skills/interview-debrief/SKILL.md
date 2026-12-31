@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A candidate has finished the interviews for one role, the interviewers have written (or still owe) feedback, and the hiring team wants to meet, weigh the evidence and record a decision.
 
-**When not to use:** One interviewer writing their own feedback (interview-feedback; this skill reads it); pulling the evidence out of one interview (interview-transcript-review); one reader's verdict across all evidence (candidate-assessment); ordering several candidates (candidate-ranking); designing the loop (interview-loop-design); changing the must-haves (role-requirements); offer terms or pay.
+**When not to use:** One interviewer writing their own feedback (interview-feedback; this skill reads it); pulling the evidence out of one interview (interview-transcript-review); one reader's verdict across all evidence (candidate-assessment); ordering several candidates (candidate-ranking); designing the loop (interview-loop-design); changing the must-haves (role-requirements); offer terms or pay (candidate-offer).
 
 ## Purpose
 
