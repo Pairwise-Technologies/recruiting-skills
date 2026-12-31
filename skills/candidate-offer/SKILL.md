@@ -43,7 +43,7 @@ Use whatever exists. Mark anything missing "to confirm" rather than guessing.
 6. **Handle asks.** A request to negotiate is normal, says nothing about fit and is recorded neutrally. Ask what is behind it ("What matters most to you in that?"); the interest may have an answer the position lacks. Answer from step 3: yes, with the approver; no, with the reason; or to its owner, replying before their decision date. Above the approved range: the step 3 answer, or its owner unpromised, on the range's reason, not a quoted figure. Share the approved range as the employer decides and local law requires. A client's bill rate or an agency's margin need not be shared, but never misstate any of them. Draft no pressure, bluffs, invented candidates or limits; if asked for one, say why not and note it for the recruiter.
 7. **Competing offers and counteroffers.** At the pre-close, ask openly about other processes: timing and what matters, not the employer or its offer. Shared figures: do not ask for proof, record them or match by reflex; respond as decided in step 3. A current employer's counter is a competing offer: handle its figures as above, never ask what they earn now or how much it rose, and if current pay is volunteered, do not record or use it. Before the call, reread their reasons for moving; if a counter comes, ask what changed and how it fits them. Disparage neither employer.
 8. **Draft the written offer after the call.** It matches the call record, and any change approved since, line by line: terms, start date, conditions and decision date. Flag any difference to whoever issues offers; they fix it before a person sends it.
-9. **Close and record.** Record the answer the day it comes: accepted, declined (a reversed yes too, with both dates) or withdrawn, with their reason in their words (minus anything step 10 bars); final terms offered; what moved, why and who approved it; the start date, or after a decline the next step and who decides it, and tell condition owners to stop any running check. For a decline, draft a short, respectful note for a person to send: thanks, the door left open, and at most one honest check ("Is there anything we could change that would change your answer?"), skipped when the reason is a term that cannot change; then no further push.
+9. **Close and record.** Record the answer the day it comes: accepted, declined (a reversed yes too, with both dates) or withdrawn, with their reason in their words (minus anything step 10 bars); final terms offered; what moved, why and who approved it; the start date, or after a decline the next step and who decides it, and tell condition owners to stop any running check. After a yes, agree who stays in touch until the start date, and how often: resignation and a counter often come in that gap. For a decline, draft a short, respectful note for a person to send: thanks, the door left open, and at most one honest check ("Is there anything we could change that would change your answer?"), skipped when the reason is a term that cannot change; then no further push.
 10. **Off-limits line,** in every plan: ask only about the job and the offer; never ask about protected characteristics (age, family, health, religion, origin and similar) or pay history, never use pay history to set the offer, and do not follow up or record them if volunteered. A colleague's request for one goes in the recruiter notes, with the job-related question every finalist gets instead (the schedule the role needs, the pay they seek). Rules on pay transparency, salary history and offer terms vary by location; check local law.
 11. **Self-check.** Every term traces to an approval; the offer check is clean; the written offer matches the call; no pressure, bluff or unapproved promise; nothing off-limits recorded.
 
@@ -59,7 +59,7 @@ Asks: <ask> · behind it: <interest> · answer: <yes, approved by> / <no, becaus
   Counter: <what changed> · their reasons for moving · <response decided>
 Written offer: matches the call record / MISMATCH: <...>, fix by <who>
 OUTCOME · <accepted / declined / withdrawn / pending>, <date> · reason: "<their words>" · final terms ... · moved: <what, why, approved by>
-  · start <date> / next: <step, decided by> · Decline note (for a person to send): ...
+  · start <date>, in touch until then: <who, how often> / next: <step, decided by> · Decline note (for a person to send): ...
 Notes for the recruiter (not shared): private flags · open items
 Off-limits: <step 10 line>
 ```
@@ -88,7 +88,7 @@ Asks: more base, same OTE · behind it: income while the territory builds · ans
   Counter: Dana expects Copperline to counter · reasons for moving (screen): larger deals, longer cycles · no matching
 Written offer (27 Nov): matches the call record, ramp and hybrid terms included
 OUTCOME · accepted, 30 Nov · reason: "Larger deals, and the ramp covers the first months." · final terms as offered, with the ramp
-  · moved: the ramp, for early income, as the split is fixed (sales director) · start 5 Jan
+  · moved: the ramp, for early income, as the split is fixed (sales director) · start 5 Jan, in touch until then: hiring manager, weekly
 Notes for the recruiter (not shared): no flags · open: none
 Off-limits: ask only about the job and the offer; nothing on age, family, health, religion, origin and similar, or pay history. Check local law.
 ```
@@ -100,6 +100,7 @@ Off-limits: ask only about the job and the offer; nothing on age, family, health
 - Terms not re-checked since the screen, so the offer meets a start date, shift, range or contract type heard differently.
 - A pressure deadline, so the candidate decides resentfully or walks away.
 - A written offer unlike the call, or showing an open condition as done.
+- Silence between the yes and the start date, so a counteroffer or second thoughts go unheard.
 - A request to negotiate read as a sign of poor fit; in lab experiments, women were often penalized more for asking.
 
 ## Forever don'ts
@@ -112,4 +113,4 @@ Off-limits: ask only about the job and the offer; nothing on age, family, health
 
 ## Provenance
 
-Built on the negotiation and offer research in `docs/SOURCES.md` (interests over positions, objective criteria and no pressure or deception, from *Getting to Yes*; testing the terms before the offer, from *Hire With Your Head*; asking for more pay penalized, women more, in lab studies); dry-run by fresh agents on synthetic cases; not yet run by an operator on a live offer; QUALITY_BAR; not a bulk AI pack.
+Built on the negotiation and offer research in `docs/SOURCES.md` (interests over positions, objective criteria and no pressure or deception, from *Getting to Yes*; testing the terms before the offer, from *Hire With Your Head*; asking for more pay penalized, women more, in lab studies); tested on synthetic cases; not yet run by an operator on a live offer; QUALITY_BAR; not a bulk AI pack.

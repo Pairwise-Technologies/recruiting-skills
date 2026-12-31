@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A finalist for one role has agreed to reference checks, usually after the interview loop or debrief or at the offer stage, and the recruiter or hiring manager wants calls that test the open questions instead of collecting praise.
 
-**When not to use:** One reader's verdict across all evidence (candidate-assessment; these notes are evidence it can read); the hiring team's decision (interview-debrief); the recruiter screen (interview-screen-guide); planning the interviews (interview-loop-design); one interviewer's feedback (interview-feedback); reading a transcript (interview-transcript-review); background, criminal, credit or education verification, a separate and regulated process; offer terms or pay.
+**When not to use:** One reader's verdict across all evidence (candidate-assessment; these notes are evidence it can read); the hiring team's decision (interview-debrief); the recruiter screen (interview-screen-guide); planning the interviews (interview-loop-design); one interviewer's feedback (interview-feedback); reading a transcript (interview-transcript-review); background, criminal, credit or education verification, a separate and regulated process; offer terms or pay (candidate-offer).
 
 ## Purpose
 
@@ -125,11 +125,11 @@ Notes for the recruiter (not in the notes): none flagged · all reached · no ba
 ## Forever don'ts
 
 - Never call or message anyone from this skill; a person makes every call.
-- No hire or no-hire verdict, scores or ranks, and no background, criminal, credit or education checks, from this skill.
+- No hire or no-hire verdict, scores or ranks (a referee's own 1 to 10 rating is recorded as their words, never averaged or compared across candidates), and no background, criminal, credit or education checks, from this skill.
 - Never ask about or record pay history or protected characteristics.
 - Never invent referees, quotes or relationships; write "not asked" or "to confirm".
 - Synthetic examples only; no real candidate or client names.
 
 ## Provenance
 
-Built on the reference-check and structured-interview research in `docs/SOURCES.md` (the *Who* reference method: referees picked from the career history and set up by the candidate, strengths, areas for improvement and a rating, and reading between the lines; a reference is one modest input; a short structured check on job-related questions); dry-run by fresh agents on synthetic cases; not yet run by an operator on a live reference check; QUALITY_BAR; not a bulk AI pack.
+Built on the reference-check and structured-interview research in `docs/SOURCES.md` (the *Who* reference method: referees picked from the career history and set up by the candidate, strengths, areas for improvement and a rating, and reading between the lines; a reference is one modest input; a short structured check on job-related questions); tested on synthetic cases; not yet run by an operator on a live reference check; QUALITY_BAR; not a bulk AI pack.
