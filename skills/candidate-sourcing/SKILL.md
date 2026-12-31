@@ -12,7 +12,7 @@ description: >-
 
 **When to use:** A role has a requirements profile (or intake notes), and the recruiter needs to find people who do this work and hand a short, justified list to outreach; or a live search has run dry.
 
-**When not to use:** Defining what to look for (role-intake, role-requirements; this skill reads them); writing to one chosen person (candidate-outreach); ordering or judging candidates (candidate-ranking, candidate-assessment); the public ad itself (role-job-description); pay benchmarking and offers. Field knowledge (titles, terms, where the work happens) comes from a matching `domain-<field>-*` skill if it covers sourcing, or a practitioner on the team.
+**When not to use:** Defining what to look for (role-intake, role-requirements; this skill reads them); writing to one chosen person (candidate-outreach); ordering or judging candidates (candidate-ranking, candidate-assessment); the public ad itself (role-job-description); pay benchmarking; offers (candidate-offer). Field knowledge (titles, terms, where the work happens) comes from a matching `domain-<field>-*` skill if it covers sourcing, or a practitioner on the team.
 
 ## Purpose
 
