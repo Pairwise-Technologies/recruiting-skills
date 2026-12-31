@@ -42,7 +42,7 @@ Use whatever exists; mark gaps "to confirm".
    - **Public or screen:** a resume-tagged item is public when a profile can show it. A screen-tagged item can steer a string, but a profile without its terms is not ruled out; the item stays to confirm. Strong-plus and not-required items are never required terms or exclusions. Knockouts are screen items; never infer work authorization from names, schools or location.
 3. **Rank the channels,** one line each on why; move one from this default order with a reason (no past applicants for a new kind of role, few referrers on a new team):
    1. **Rediscovery:** past applicants, finalists and prospects in the team's system, with evidence on file. Check why they left, whether they may be contacted, their current employer against step 1, and anything over a year old. Internal candidates go through the internal process, confidentially.
-   2. **Referrals:** ask with the evidence list, not "know anyone good?", across the hiring team, the recruiter's network and, in-house, the company. Referred hires accept more offers and quit less, but referrals resemble the people who make them, so never the only channel.
+   2. **Referrals:** ask with the evidence list, not "know anyone good?", across the hiring team, the recruiter's network and, in-house, the company. Referred candidates accept offers more often and quit less once hired, but referrals resemble the people who make them, so never the only channel.
    3. **Professional networks:** the step 5 strings, plus site filters (area, company size).
    4. **Communities and events:** open source, publications, patents, talks, portfolios, articles, member forums and job boards; rank high where the work is public or the field gathers (rarely in sales or finance).
    5. **Job ads,** one channel (role-job-description writes the ad); they reach people already looking.
@@ -123,4 +123,4 @@ Off-limits: only the job; nothing on age, family, health, religion, origin and s
 
 ## Provenance
 
-Built on the sourcing method and the referral and hiring-bias research in `docs/SOURCES.md` (Boolean and site-restricted search strings; referrals are hired and stay more often but mirror the people who make them; names as a biased filter); dry-run by fresh agents on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.
+Built on the sourcing method and the referral and hiring-bias research in `docs/SOURCES.md` (Boolean and site-restricted search strings; referrals are hired and stay more often but mirror the people who make them; names as a biased filter); tested on synthetic cases; not yet run by an operator on a live search; QUALITY_BAR; not a bulk AI pack.
