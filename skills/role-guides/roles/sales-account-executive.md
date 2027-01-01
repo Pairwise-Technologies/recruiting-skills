@@ -1,17 +1,16 @@
 # Role guide: Sales account executive (B2B tech)
 
-Assistive only; never contact candidates, set comp or pass marks, use protected-characteristic signals, or give legal advice (check local salary-history law before asking about past pay or commissions). Boundary: `role-guides` covers what is unique to one role; shared field knowledge lives in the matching domain skill.
+Assistive only; never contact candidates, set comp or pass marks, use protected-characteristic signals, ask about past pay or commissions, or give legal advice. Boundary: `role-guides` covers what is unique to one role; shared field knowledge lives in the matching domain skill.
 
 ## What the role really is
 - Quota-carrying closer owning discovery, demo, proposal, negotiation, and close.
 - SMB, mid-market, enterprise, and strategic AEs are different jobs, not one job at larger deal sizes: buyer seniority, stakeholder count, cycle length, and supporting team all change.
-- PLG AE is a distinct motion: requires turning product-usage signals into expansion or conversion deals and layering a sales-led motion onto self-serve adoption.
+- A product-led growth (PLG) AE is a distinct motion: requires turning product-usage signals into expansion or conversion deals and layering a sales-led motion onto self-serve adoption.
 - Title confusion: an advertising-agency "Account Executive" is an entry-level client-services role with no quota, whereas a media-side ad-sales AE carries quota. SDR and BDR invert between inbound and outbound across companies, so ask the motion, not the title.
 
 ## Adjacent and alternative roles
-- Internal promotions tend to outperform external hires early (Bidwell, 2011), though external SDR-to-AE moves are a large share of first-time AE pools.
+- SDRs moving up are a common source of first-time AEs. Look at internal ones first: in a study of one investment bank, people promoted into a job outperformed external hires for their first two years (Bidwell, 2011). It did not study sales teams.
 - B2B account managers and solutions engineers who owned commercial closes convert better than non-selling domain experts, who rarely become strong closers.
-- Former recruiters can make good sales hires for products sold to recruiters: they know the buyer's pain and are used to high-activity outreach, persuasion, and pipeline management (Kazanjy, 2020).
 
 ## Where to source and the signals that matter
 - Match the sale, not the product category: buyer persona, deal size, cycle tempo, sales motion, and share of self-sourced pipeline matter more than industry.
@@ -24,7 +23,7 @@ Assistive only; never contact candidates, set comp or pass marks, use protected-
 - Over-weighting product-category experience over matching deal size, buyer, and sales motion.
 - Over-scoring small-deal closing tactics and objection handling for larger deals: in Rackham's SPIN research (*SPIN Selling*, 1988), closing techniques that work in small accounts lose business as the sale grows, and objection-handling skills contribute very little in major sales.
 - Treating headline attainment or President's Club awards as verified without quota basis, territory context, or manager confirmation.
-- Hiring a single first sales rep at an early-stage company instead of two: practitioners (Roberge; Kazanjy) advise hiring two, because it separates rep fit from product-market fit.
+- Hiring a single first sales rep at an early-stage company instead of two: Kazanjy (2020) advises hiring two, because it separates rep fit from product-market fit.
 
 ## How the loop should differ
 - Treat the candidate's own discovery, preparation, pacing, and close during the interview as work-sample evidence. Come ready with your team's attainment distribution, comp structure, and inbound/outbound pipeline mix.

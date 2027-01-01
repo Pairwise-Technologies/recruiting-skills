@@ -53,7 +53,7 @@ Keep a presented slate honest over time. Most slates change because of the candi
 
 **Slate (synthetic):** Fernvale mid-market AE, requirements v2 (fictional). Sent 4 November: Elena Sorensen, Kofi Mensah, Dana Whitfield; Jordan Ellis added 6 November as a backup. Review on 10 November.
 
-**Elena Sorensen: keep** (confidence: high). Still engaged; OTE ask unchanged at $160K, the named risk. She agreed to share her resume and comp ask. **Why-fit note:** Elena has closed mid-market HR software deals as the named seller for 3 years and grew her territory from 6 to 15 accounts. A 3 November screen confirmed three deals she closed alone. Open: her OTE ask is just above the band.
+**Elena Sorensen: keep** (confidence: high). Still engaged; OTE ask unchanged at $210K, the named risk. She agreed to share her resume and comp ask. **Why-fit note:** Elena has closed mid-market HR software deals as the named seller for 3 years and grew her territory from 6 to 15 accounts. A 3 November screen confirmed three deals she closed alone. Open: her OTE ask is just above the band.
 
 **Kofi Mensah: watch** (confidence: medium). The snapshot's dated risk came due: his other offer expires 14 November, and he would wait for Fernvale only with an interview this week. He agreed to share the deadline with the hiring team. **Next fact:** an interview date by 13 November. **Why-fit note:** Kofi closes full-cycle deals selling finance software and owned a region from launch. Open: a screen for this role.
 

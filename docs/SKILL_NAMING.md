@@ -1,6 +1,6 @@
 # SKILL_NAMING
 
-How skills written in this repo, or anywhere in the org, are named. The same rule ships as the `skill-naming` agent skill, which agents use when they create a skill.
+How skills written in this repo are named. The rule works for any skill library, so teams can reuse it for their own.
 
 ## Scope
 
@@ -17,7 +17,7 @@ Order words from least specific to most specific, so a sorted list groups relate
 - **Subject first:** what the skill works on, or the tool it wraps (`candidate`, `role`, `github`, `db-migration`).
 - **Narrowing words next,** only as many as needed to tell siblings apart.
 - **Task last, as a noun:** `assessment`, `outreach`, `audit`, `fix`. Leave it out when the subject already says it (`release-notes`).
-- **Org qualifier at the end,** only for an org-specific overlay on a general subject (`webflow-pairwise`). The overlay then sorts next to the general skills for that tool.
+- **Org qualifier at the end,** only for an org-specific overlay on a general subject (`candidate-outreach-acme`). The overlay then sorts next to the general skill it extends.
 - **Field knowledge packs** that other skills load use `domain-<field>-<area>` (`domain-engineering-hardware`). Keep two levels until one grows too large.
 
 ## Format
@@ -38,7 +38,7 @@ Order words from least specific to most specific, so a sorted list groups relate
 | Draft | Better | Why |
 |---|---|---|
 | `fix-db-migration` | `db-migration-fix` | Subject first |
-| `pairwise-daily-outreach` | `outreach-daily-pairwise` | Org goes last |
+| `acme-candidate-outreach` | `candidate-outreach-acme` | Org goes last |
 | `outreach` | `candidate-outreach` | Joins its group |
 | `role-assessment` | `role-requirements` | Distinct from `candidate-assessment` |
 
