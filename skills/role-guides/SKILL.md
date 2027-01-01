@@ -66,8 +66,8 @@ With no file: `No role file for <role>; using <core skills> as written. Suggest 
 ## How to add a role file
 
 1. Copy `roles/_template.md` to `roles/<slug>.md`, slug field first (`sales-account-executive`). Fill every section; delete the authoring comment.
-2. Cut any line that would still be true for most other roles. Keep it under about 80 lines, with examples from the Fernvale story only.
-3. Sources: books and peer-reviewed studies only, each verified at source (title, authors, year and the claim the line uses it for) and added to `docs/SOURCES.md`. No web pages, blogs, podcasts, forums or government guides; no pay numbers or market-rate claims; no legal advice beyond the local-law line.
+2. Cut any line that would still be true for most other roles. Keep it under about 80 lines, with examples from the Fernvale story, or from Northwind Devices (fictional wearables maker) for hardware roles.
+3. Sources: books and peer-reviewed studies only, each verified at source (title, authors, year and the claim the line uses it for) and added to `docs/SOURCES.md`. A published technical standard may be cited in the role file alone, for what it covers. No web pages, blogs, podcasts, forums or government guides; no pay numbers or market-rate claims; no legal advice beyond the local-law line.
 4. Dry-run the file with this skill on a synthetic case, then submit one role per PR after the pilot.
 
 ## Worked synthetic example
